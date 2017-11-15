@@ -1,26 +1,25 @@
-#summary Quick Links to all the primary source files and syntax rules
-#labels Featured
-= Rebellion Syntax = 
+# Quick Links to all the primary source files and syntax rules
+## Rebellion Syntax
 
-  * [Ability Ability ]
-  * [Brushes Brushes ]
-  * [Buff Buff ]
-  * [CannonShell CannonShell ]
-  * [CapitalShip CapitalShip ]
-  * [Constants Gameplay Constants ]
-  * [EntryVehicle EntryVehicle ]
-  * [Fighter Fighter ]
-  * [Frigate Frigate ]
-  * [Galaxy Galaxy]
-  * [GalaxyScenarioDef GalaxyScenarioDef ]
-  * [GameplayConstants GameplayConstants ]
+  * [Ability| Ability ]
+  * [Brushes| Brushes ]
+  * [Buff| Buff ]
+  * [CannonShell| CannonShell ]
+  * [CapitalShip| CapitalShip ]
+  * [Constants| Constants ]
+  * [EntryVehicle| EntryVehicle ]
+  * [Fighter| Fighter ]
+  * [Frigate| Frigate ]
+  * [Galaxy| Galaxy]
+  * [GalaxyScenarioDef| GalaxyScenarioDef ]
+  * [GameplayConstants| GameplayConstants ]
   * Mission
    * MissionBuildMines
    * MissionBuildStarBase
    * MissionCaptureResources
    * MissionFosterRelationships
-  * [PipCloud PipCloud ]
-  * [PlanetBonus PlanetBonus ]
+  * [PipCloud| PipCloud ]
+  * [PlanetBonus| PlanetBonus ]
   * PlanetModule
    * [PlanetModuleHangarDefense]
    * [PlanetModuleRefinery]
@@ -28,15 +27,15 @@
    * [PlanetModuleStandard]
    * [PlanetModuleTradePort]
    * [PlanetModuleWeaponDefense]
-  * [Planet Planet ]
-  * [Player Player ]
-  * [Quest Quest ]
-  * [ResearchSubject ResearchSubject ]
-  * [ResourceAsteroid ResourceAsteroid ]
-  * [SpaceMine SpaceMine ]
-  * [Squad Squad ]
-  * [StarBaseUpgrade StarBaseUpgrade ]
-  * [StarBase StarBase ]
-  * [Star Star ]
-  * [Str String Info]
-  * [Sounddata Sounddata ]
+  * [Planet| Planet ]
+  * [Player| Player ]
+  * [Quest| Quest ]
+  * [ResearchSubject| ResearchSubject ]
+  * [ResourceAsteroid| ResourceAsteroid ]
+  * [SpaceMine| SpaceMine ]
+  * [Squad| Squad ]
+  * [StarBaseUpgrade| StarBaseUpgrade ]
+  * [StarBase| StarBase ]
+  * [Star| Star ]
+  * [Str| String Info]
+  * [Sounddata| Sounddata ]
