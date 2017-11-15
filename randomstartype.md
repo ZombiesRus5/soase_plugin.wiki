@@ -1,0 +1,20 @@
+==References==
+ * [[RebellionGalaxy|Galaxy]]
+
+ * [[RebellionRandomStarType| RandomStarType]]
+   * type: [[Any]]
+   * radius: [[Integer]]
+   * [[RebellionmoveAreaRadius|moveAreaRadius]]: [[Decimal]]
+   * [[RebellionhyperspaceExitRadius|hyperspaceExitRadius]]: [[Decimal]]
+   * connectionStarRadiusRange: [[Decimal]]
+   * connectionChance: [[Decimal]]
+   * maxPlayerCount: [[Integer]]
+   * ringCount: [Iteration]
+     * [[Rebellionring| ring]]
+       * [[RebellionstarRadiusRange| starRadiusRange]]
+         * minPercentage: [[Decimal]]
+         * maxPercentage: [[Decimal]]
+       * militiaColonizationPerc: [[Integer]]
+       * planetGroupCount: [Iteration]
+         * [[RebellionPlanetGroupType|planetGroup]]: [[PlanetGroupType]]
+

@@ -1,0 +1,23 @@
+==References==
+ * [[RebellionAbility|Ability]]
+ * [[RebellionCapitalShip|CapitalShip]]
+ * [[RebellionCosmetic|Cosmetic]]
+ * [[RebellionFrigate|Frigate]]
+ * [[RebellionPlanet|Planet]]
+ * [[RebellionPlanetModuleHangarDefense|PlanetModuleHangarDefense]]
+ * [[RebellionPlanetModuleRefinery|PlanetModuleRefinery]]
+ * [[RebellionPlanetModuleShipFactory|PlanetModuleShipFactory]]
+ * [[RebellionPlanetModuleStandard|PlanetModuleStandard]]
+ * [[RebellionPlanetModuleTradePort|PlanetModuleTradePort]]
+ * [[RebellionPlanetModuleWeaponDefense|PlanetModuleWeaponDefense]]
+ * [[RebellionQuest|Quest]]
+ * [[RebellionResearchSubject|ResearchSubject]]
+ * [[RebellionSpaceMine|SpaceMine]]
+ * [[RebellionStarBaseUpgrade|StarBaseUpgrade]]
+ * [[RebellionTitan|Titan]]
+
+ * [[RebellionCost| Cost]]
+   * credits: [[Decimal]]
+   * metal: [[Decimal]]
+   * crystal: [[Decimal]]
+

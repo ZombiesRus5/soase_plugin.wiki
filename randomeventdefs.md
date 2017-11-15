@@ -1,0 +1,10 @@
+ * [[RebellionRandomeventdefs| Randomeventdefs]]
+   * initialSpawnTimeMin: [[Decimal]]
+   * initialSpawnTimeMax: [[Decimal]]
+   * failedRespawnTimeMin: [[Decimal]]
+   * failedRespawnTimeMax: [[Decimal]]
+   * lowAllegianceCheckPeriod: [[Decimal]]
+   * lowAllegianceThreshold: [[Decimal]]
+   * randomEventDefCount: [Iteration]
+     * [[RebellionRandomEventDefType|randomEventDef]]: [[RandomEventDefType]]
+

@@ -1,0 +1,21 @@
+==References==
+ * [[RebellionMissionAttackPlanet|MissionAttackPlanet]]
+ * [[RebellionMissionBuildMines|MissionBuildMines]]
+ * [[RebellionMissionBuildStarBase|MissionBuildStarBase]]
+ * [[RebellionMissionCaptureResources|MissionCaptureResources]]
+ * [[RebellionMissionColonize|MissionColonize]]
+ * [[RebellionMissionDefendFlagship|MissionDefendFlagship]]
+ * [[RebellionMissionExplore|MissionExplore]]
+ * [[RebellionMissionFosterRelationships|MissionFosterRelationships]]
+ * [[RebellionMissionRaid|MissionRaid]]
+
+==Values==
+ * [[RebellionAttackPlanet|AttackPlanet]]
+ * [[RebellionBuildMines|BuildMines]]
+ * [[RebellionBuildStarBase|BuildStarBase]]
+ * [[RebellionCaptureResources|CaptureResources]]
+ * [[RebellionColonize|Colonize]]
+ * [[RebellionDefendFlagship|DefendFlagship]]
+ * [[RebellionExplore|Explore]]
+ * [[RebellionFosterRelationships|FosterRelationships]]
+ * [[RebellionRaid|Raid]]

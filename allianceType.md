@@ -1,0 +1,23 @@
+==References==
+ * [[RebellionResearchBoolModifierType|ResearchBoolModifierType]]
+
+==Values==
+ * [[RebellionAntimatterPact|AntimatterPact]]
+ * [[RebellionArmorPact|ArmorPact]]
+ * [[RebellionBeamWeaponPact|BeamWeaponPact]]
+ * [[RebellionCulturePact|CulturePact]]
+ * [[RebellionEfficiencyPact|EfficiencyPact]]
+ * [[RebellionEnergyWeaponCooldownPact|EnergyWeaponCooldownPact]]
+ * [[RebellionInvalid|Invalid]]
+ * [[RebellionMarketPact|MarketPact]]
+ * [[RebellionMassReductionPact|MassReductionPact]]
+ * [[RebellionMetalCrystalPact|MetalCrystalPact]]
+ * [[RebellionPhaseJumpPact|PhaseJumpPact]]
+ * [[RebellionPlanetBombingPact|PlanetBombingPact]]
+ * [[RebellionResearchPact|ResearchPact]]
+ * [[RebellionShieldPact|ShieldPact]]
+ * [[RebellionSupplyPact|SupplyPact]]
+ * [[RebellionTacticalSlotsPact|TacticalSlotsPact]]
+ * [[RebellionThrusterPact|ThrusterPact]]
+ * [[RebellionTradeIncomePact|TradeIncomePact]]
+ * [[RebellionWeaponCooldownPact|WeaponCooldownPact]]

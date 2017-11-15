@@ -1,0 +1,35 @@
+==References==
+ * [[RebellionCapitalShip|CapitalShip]]
+ * [[RebellionCosmetic|Cosmetic]]
+ * [[RebellionFighter|Fighter]]
+ * [[RebellionFrigate|Frigate]]
+ * [[RebellionPlanetModuleHangarDefense|PlanetModuleHangarDefense]]
+ * [[RebellionPlanetModuleWeaponDefense|PlanetModuleWeaponDefense]]
+ * [[RebellionStarBase|StarBase]]
+ * [[RebellionTitan|Titan]]
+
+ * [[RebellionWeapon| Weapon]]
+   * [[RebellionWeaponType|WeaponType]]: [[Enumeration]]
+     * Beam
+     * Projectile
+     * Missile
+   * [[RebelliondamageEnums| damageEnums]]
+     * [[RebellionAttackType|AttackType]]: [[Enumeration]]
+     * [[RebelliondamageAffectType|DamageAffectType]]: [[Enumeration]]
+     * [[RebellionDamageApplyType|DamageApplyType]]: [[Enumeration]]
+     * [[RebelliondamageType|DamageType]]: [[Enumeration]]
+     * [[RebellionWeaponClassType|WeaponClassType]]: [[Enumeration]]
+   * [[RebellionDamagePerBank_FRONT|DamagePerBank:FRONT]]: [[Decimal]]
+   * [[RebellionDamagePerBank_BACK|DamagePerBank:BACK]]: [[Decimal]]
+   * [[RebellionDamagePerBank_LEFT|DamagePerBank:LEFT]]: [[Decimal]]
+   * [[RebellionDamagePerBank_RIGHT|DamagePerBank:RIGHT]]: [[Decimal]]
+   * Range: [[Decimal]]
+   * [[RebellionPreBuffCooldownTime|PreBuffCooldownTime]]: [[Decimal]]
+   * CanFireAtFighter: [[Boolean]]
+   * [[RebellionSynchronizedTargeting|SynchronizedTargeting]]: [[Boolean]]
+   * [[RebellionPointStaggerDelay|PointStaggerDelay]]: [[Decimal]]
+   * [[RebellionTravelSpeed|TravelSpeed]]: [[Decimal]]
+   * [[RebellionDuration|Duration]]: [[Decimal]]
+   * [[RebellionfireConstraintType|fireConstraintType]]: [[Condition]]
+   * [[RebellionweaponEffectsDef|WeaponEffects]]: [[weaponEffectsDef]]
+

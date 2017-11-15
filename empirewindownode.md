@@ -1,0 +1,3 @@
+ * [[RebellionEmpireWindowNode| EmpireWindowNode]]
+   * EmpireWindowHyperspaceNodeIcon: [[Brush]]
+
