@@ -14,10 +14,10 @@
   * [[GalaxyScenarioDef| GalaxyScenarioDef ]]
   * [[GameplayConstants| GameplayConstants ]]
   * Mission
-   * MissionBuildMines
-   * MissionBuildStarBase
-   * MissionCaptureResources
-   * MissionFosterRelationships
+   ** MissionBuildMines
+   ** MissionBuildStarBase
+   ** MissionCaptureResources
+   ** MissionFosterRelationships
   * [[PipCloud| PipCloud ]]
   * [[PlanetBonus| PlanetBonus ]]
   * PlanetModule
