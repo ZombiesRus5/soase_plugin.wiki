@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
 
- * [[RebellionOrbitBodyType| OrbitBodyType]]
+ * [[OrbitBodyType| OrbitBodyType]]
    * typeName: [[Any]]
    * entityDefName: [[Entity]]
    * defaultTemplateName: [[GalaxyTemplate]]

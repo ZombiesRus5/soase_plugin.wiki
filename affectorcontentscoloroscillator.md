@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionAffectorContentsColorOscillator| AffectorContentsColorOscillator]]
+ * [[AffectorContentsColorOscillator| AffectorContentsColorOscillator]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * StartTime: [[Decimal]]

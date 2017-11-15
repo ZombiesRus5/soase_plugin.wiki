@@ -1,6 +1,6 @@
-[[RebellionfireConstraintType|fireConstraintType]]: [[Condition]]
+[[fireConstraintType|fireConstraintType]]: [[Condition]]
    * CanAlwaysFire
    * Research
-     * [[RebellionresearchPrerequisites| researchPrerequisites]]
+     * [[researchPrerequisites| researchPrerequisites]]
    * StarBaseUpgradeLevel
      * requiredStarBaseWeaponLevel: [[Integer]]

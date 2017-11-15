@@ -1,4 +1,4 @@
-[[Rebelliontype|type]]: [[Condition]]
+[[type|type]]: [[Condition]]
    * Dialogue
      * is3D: [[Boolean]]
      * priority: [[Integer]]

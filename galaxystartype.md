@@ -1,22 +1,22 @@
 ==References==
  * [[RebellionGalaxy|Galaxy]]
 
- * [[RebellionGalaxyStarType| GalaxyStarType]]
+ * [[GalaxyStarType| GalaxyStarType]]
    * designName: [[Any]]
    * inGameName: [[Any]]
    * type: [[GalaxyDesign]]
    * pos: [[Position]]
    * radius: [[Decimal]]
-   * [[RebellionmoveAreaRadius|moveAreaRadius]]: [[Decimal]]
-   * [[RebellionhyperspaceExitRadius|hyperspaceExitRadius]]: [[Decimal]]
+   * [[moveAreaRadius|moveAreaRadius]]: [[Decimal]]
+   * [[hyperspaceExitRadius|hyperspaceExitRadius]]: [[Decimal]]
    * planetCount: [Iteration]
-     * [[RebellionGalaxyPlanetType|planet]]: [[GalaxyPlanetType]]
+     * [[GalaxyPlanetType|planet]]: [[GalaxyPlanetType]]
    * connectionCount: [Iteration]
-     * [[Rebellionconnection| connection]]
+     * [[connection| connection]]
        * planetIndexA: [[Integer]]
        * planetIndexB: [[Integer]]
        * spawnProbability: [[Decimal]]
-       * [[Rebelliontype|type]]: [[Enumeration]]
+       * [[type|type]]: [[Enumeration]]
          * PhaseLane
          * Wormhole
    * entityCount: [[Integer]]

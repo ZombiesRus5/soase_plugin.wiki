@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionSounddata|Sounddata]]
 
- * [[RebellionMusic| Music]]
+ * [[Music| Music]]
    * name: [[Any]]
    * fileName: [[SoundFile]]
    * isLooping: [[Boolean]]

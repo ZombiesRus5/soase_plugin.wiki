@@ -18,9 +18,9 @@
  * [[RebellionTitanUpgrade|TitanUpgrade]]
  * [[RebellionWeapon|Weapon]]
 
- * [[RebellionresearchPrerequisites| researchPrerequisites]]
+ * [[researchPrerequisites| researchPrerequisites]]
    * NumResearchPrerequisites: [Iteration]
-     * [[RebellionResearchPrerequisite| ResearchPrerequisite]]
+     * [[ResearchPrerequisite| ResearchPrerequisite]]
        * Subject: [[Entity]]
        * Level: [[Integer]]
    * RequiredFactionNameID: [[StringInfo]]

@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionKilledType| KilledType]]
+ * [[KilledType| KilledType]]
    * AllyKilled: [[Decimal]]
    * EnemyKilled: [[Decimal]]
 

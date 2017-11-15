@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionAffectorContentsFade| AffectorContentsFade]]
+ * [[AffectorContentsFade| AffectorContentsFade]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * StartTime: [[Decimal]]

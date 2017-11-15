@@ -1,8 +1,8 @@
-[[RebellionhasWeaponEffects|hasWeaponEffects]]: [[Condition]]
+[[hasWeaponEffects|hasWeaponEffects]]: [[Condition]]
    * FALSE
    * TRUE
-     * [[RebellionweaponEffectOriginType|weaponEffectOriginType]]: [[Condition]]
-     * [[RebellionweaponEffectImpactOffsetType|weaponEffectImpactOffsetType]]: [[Enumeration]]
+     * [[weaponEffectOriginType|weaponEffectOriginType]]: [[Condition]]
+     * [[weaponEffectImpactOffsetType|weaponEffectImpactOffsetType]]: [[Enumeration]]
      * canWeaponEffectHitHull: [[Boolean]]
      * canWeaponEffectHitShields: [[Boolean]]
-     * [[RebellionweaponEffectsDef| weaponEffectsDef]]
+     * [[weaponEffectsDef| weaponEffectsDef]]

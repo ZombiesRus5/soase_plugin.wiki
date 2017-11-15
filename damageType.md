@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionWeapon|Weapon]]
+ * [[Weapon|Weapon]]
 
 ==Values==
  * [[RebellionPHYSICAL|PHYSICAL]]

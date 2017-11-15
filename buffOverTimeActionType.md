@@ -1,51 +1,51 @@
-[[RebellionbuffOverTimeActionType|buffOverTimeActionType]]: [[Condition]]
+[[buffOverTimeActionType|buffOverTimeActionType]]: [[Condition]]
    * DoDamage
-     * [[RebellionGenericLevel|damageRate]]: [[GenericLevel]]
-     * [[RebelliondamageAffectType|damageAffectType]]: [[Enumeration]]
-     * [[RebelliondamageType|damageType]]: [[Enumeration]]
+     * [[GenericLevel|damageRate]]: [[GenericLevel]]
+     * [[damageAffectType|damageAffectType]]: [[Enumeration]]
+     * [[damageType|damageType]]: [[Enumeration]]
      * isDamageShared: [[Boolean]]
    * DoDamageAndGiveResourceCostPerc
-     * [[RebellionGenericLevel|resourceGainPerc]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|damageRate]]: [[GenericLevel]]
+     * [[GenericLevel|resourceGainPerc]]: [[GenericLevel]]
+     * [[GenericLevel|damageRate]]: [[GenericLevel]]
    * DoDamageToPlanet
-     * [[RebellionGenericLevel|damageRate]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|populationKillRate]]: [[GenericLevel]]
+     * [[GenericLevel|damageRate]]: [[GenericLevel]]
+     * [[GenericLevel|populationKillRate]]: [[GenericLevel]]
    * DoDamageToTarget
-     * [[RebellionGenericLevel|damageRate]]: [[GenericLevel]]
-     * [[RebelliondamageAffectType|damageAffectType]]: [[Enumeration]]
-     * [[RebelliondamageType|damageType]]: [[Enumeration]]
+     * [[GenericLevel|damageRate]]: [[GenericLevel]]
+     * [[damageAffectType|damageAffectType]]: [[Enumeration]]
+     * [[damageType|damageType]]: [[Enumeration]]
      * isDamageShared: [[Boolean]]
    * DoModuleConstruction
-     * [[RebellionGenericLevel|buildRate]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|moduleCostFraction]]: [[GenericLevel]]
+     * [[GenericLevel|buildRate]]: [[GenericLevel]]
+     * [[GenericLevel|moduleCostFraction]]: [[GenericLevel]]
    * DoPercOfMaxDamageToPlanet
-     * [[RebellionGenericLevel|damageRate]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|populationKillRate]]: [[GenericLevel]]
+     * [[GenericLevel|damageRate]]: [[GenericLevel]]
+     * [[GenericLevel|populationKillRate]]: [[GenericLevel]]
    * DrainAntiMatter
-     * [[RebellionGenericLevel|drainAntiMatterRate]]: [[GenericLevel]]
+     * [[GenericLevel|drainAntiMatterRate]]: [[GenericLevel]]
    * DrainAntiMatterAndDoDamage
-     * [[RebellionGenericLevel|drainAntiMatterRate]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|damageRate]]: [[GenericLevel]]
+     * [[GenericLevel|drainAntiMatterRate]]: [[GenericLevel]]
+     * [[GenericLevel|damageRate]]: [[GenericLevel]]
      * isDamageShared: [[Boolean]]
    * EarnCredits
-     * [[RebellionGenericLevel|earnRate]]: [[GenericLevel]]
+     * [[GenericLevel|earnRate]]: [[GenericLevel]]
    * EarnResources
-     * [[RebellionGenericLevel|earnRate]]: [[GenericLevel]]
+     * [[GenericLevel|earnRate]]: [[GenericLevel]]
    * Magnetize
-     * [[RebelliontargetFilter| targetFilter]]
-     * [[RebellionGenericLevel|range]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|maxNumTargets]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|damagePerImpact]]: [[GenericLevel]]
+     * [[targetFilter| targetFilter]]
+     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[GenericLevel|maxNumTargets]]: [[GenericLevel]]
+     * [[GenericLevel|damagePerImpact]]: [[GenericLevel]]
      * pullForceMagnitude: [[Decimal]]
    * RestoreAllegiance
-     * [[RebellionGenericLevel|allegianceRestoreRate]]: [[GenericLevel]]
+     * [[GenericLevel|allegianceRestoreRate]]: [[GenericLevel]]
    * RestoreAntiMatter
-     * [[RebellionGenericLevel|antiMatterRestoreRate]]: [[GenericLevel]]
+     * [[GenericLevel|antiMatterRestoreRate]]: [[GenericLevel]]
    * RestoreHull
-     * [[RebellionGenericLevel|hullRestoreRate]]: [[GenericLevel]]
+     * [[GenericLevel|hullRestoreRate]]: [[GenericLevel]]
    * RestorePlanetHealth
-     * [[RebellionGenericLevel|planetHealthRestoreRate]]: [[GenericLevel]]
+     * [[GenericLevel|planetHealthRestoreRate]]: [[GenericLevel]]
    * RestoreShields
-     * [[RebellionGenericLevel|shieldRestoreRate]]: [[GenericLevel]]
+     * [[GenericLevel|shieldRestoreRate]]: [[GenericLevel]]
    * StealPlanetProduction
-     * [[RebellionGenericLevel|stolenPlanetProductionPerc]]: [[GenericLevel]]
+     * [[GenericLevel|stolenPlanetProductionPerc]]: [[GenericLevel]]

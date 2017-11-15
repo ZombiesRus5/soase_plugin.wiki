@@ -1,3 +1,3 @@
- * [[RebellionMissionFosterRelationships| MissionFosterRelationships]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionFosterRelationships| MissionFosterRelationships]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

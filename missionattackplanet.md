@@ -1,3 +1,3 @@
- * [[RebellionMissionAttackPlanet| MissionAttackPlanet]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionAttackPlanet| MissionAttackPlanet]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

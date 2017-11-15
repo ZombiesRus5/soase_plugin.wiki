@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionBrushes|Brushes]]
 
- * [[RebellionBrushType| BrushType]]
+ * [[BrushType| BrushType]]
    * name: [[Any]]
-   * [[Rebellioncontent|content]]: [[Condition]]
+   * [[content|content]]: [[Condition]]
 

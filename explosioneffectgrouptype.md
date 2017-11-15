@@ -1,13 +1,13 @@
 ==References==
  * [[RebellionExplosiondata|Explosiondata]]
 
- * [[RebellionExplosionEffectGroupType| ExplosionEffectGroupType]]
+ * [[ExplosionEffectGroupType| ExplosionEffectGroupType]]
    * groupName: [[Any]]
    * explosionEffectDefCount: [Iteration]
-     * [[RebellionexplosionEffectDef| explosionEffectDef]]
+     * [[explosionEffectDef| explosionEffectDef]]
        * totalPlayTime: [[Integer]]
        * makeMeshInvisibleTime: [[Integer]]
        * subExplosionCount: [Iteration]
-         * [[RebellionsubExplosion| subExplosion]]
-           * [[Rebelliontype|type]]: [[Condition]]
+         * [[subExplosion| subExplosion]]
+           * [[type|type]]: [[Condition]]
 

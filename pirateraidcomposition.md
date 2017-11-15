@@ -1,14 +1,14 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionPirateRaidComposition| PirateRaidComposition]]
+ * [[PirateRaidComposition| PirateRaidComposition]]
    * requiredShipCount: [Iteration]
-     * [[RebellionrequiredShip| requiredShip]]
+     * [[requiredShip| requiredShip]]
        * type: [[Entity]]
        * minCount: [[Integer]]
        * maxCount: [[Integer]]
    * randomShipCount: [Iteration]
-     * [[RebellionrandomShip| randomShip]]
+     * [[randomShip| randomShip]]
        * type: [[Entity]]
        * weight: [[Integer]]
 

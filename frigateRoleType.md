@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionFrigate|Frigate]]
+ * [[Frigate|Frigate]]
 
 ==Values==
  * [[RebellionAbilityCreated|AbilityCreated]]

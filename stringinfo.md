@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionStr|Str]]
 
- * [[RebellionStringInfo| StringInfo]]
+ * [[StringInfo| StringInfo]]
    * ID: [[Any]]
    * Value: [[Any]]
 

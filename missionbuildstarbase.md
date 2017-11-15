@@ -1,3 +1,3 @@
- * [[RebellionMissionBuildStarBase| MissionBuildStarBase]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionBuildStarBase| MissionBuildStarBase]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

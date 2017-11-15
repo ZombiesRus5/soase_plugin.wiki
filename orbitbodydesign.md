@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
 
- * [[RebellionOrbitBodyDesign| OrbitBodyDesign]]
+ * [[OrbitBodyDesign| OrbitBodyDesign]]
    * designName: [[Any]]
    * designStringId: [[StringInfo]]
    * orbitBodyTypeCount: [Iteration]

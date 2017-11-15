@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionResearchBoolModifierType|ResearchBoolModifierType]]
+ * [[ResearchBoolModifierType|ResearchBoolModifierType]]
 
 ==Values==
  * [[RebellionAntimatterPact|AntimatterPact]]

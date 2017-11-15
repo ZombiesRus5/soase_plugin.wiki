@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionWeapon|Weapon]]
+ * [[Weapon|Weapon]]
 
 ==Values==
  * [[RebellionAFFECTS_ONLY_HULL|AFFECTS_ONLY_HULL]]

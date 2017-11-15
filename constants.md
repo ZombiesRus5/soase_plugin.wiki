@@ -1,3 +1,3 @@
- * [[RebellionConstants| Constants]]
-   * [[RebellionGameplayConstants| GameplayConstants]]
+ * [[Constants| Constants]]
+   * [[GameplayConstants| GameplayConstants]]
 

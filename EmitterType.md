@@ -1,7 +1,7 @@
-[[RebellionEmitterType|EmitterType]]: [[Condition]]
+[[EmitterType|EmitterType]]: [[Condition]]
    * Point
-     * [[RebellionEmitterContentsPoint|EmitterContents]]: [[EmitterContentsPoint]]
+     * [[EmitterContentsPoint|EmitterContents]]: [[EmitterContentsPoint]]
    * Ring
-     * [[RebellionEmitterContentsRing|EmitterContents]]: [[EmitterContentsRing]]
+     * [[EmitterContentsRing|EmitterContents]]: [[EmitterContentsRing]]
    * Sphere
-     * [[RebellionEmitterContentsSphere|EmitterContents]]: [[EmitterContentsSphere]]
+     * [[EmitterContentsSphere|EmitterContents]]: [[EmitterContentsSphere]]

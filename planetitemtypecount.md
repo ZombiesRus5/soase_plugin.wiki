@@ -1,4 +1,4 @@
- * [[RebellionPlanetItemTypeCount| PlanetItemTypeCount]]
+ * [[PlanetItemTypeCount| PlanetItemTypeCount]]
    * planetItemTypeCount: [Iteration]
-     * [[RebellionEntityDesign|planetItemType]]: [[EntityDesign]]
+     * [[EntityDesign|planetItemType]]: [[EntityDesign]]
 

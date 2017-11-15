@@ -1,4 +1,4 @@
- * [[RebellionGroups| Groups]]
+ * [[Groups| Groups]]
    * groups: [Iteration]
-     * [[RebellionGroupType|group]]: [[GroupType]]
+     * [[GroupType|group]]: [[GroupType]]
 

@@ -2,7 +2,7 @@
  * [[RebellionGalaxy|Galaxy]]
  * [[RebellionRandomStarType|RandomStarType]]
 
- * [[RebellionPlanetGroupType| PlanetGroupType]]
+ * [[PlanetGroupType| PlanetGroupType]]
    * minCount: [[Integer]]
    * maxCount: [[Integer]]
    * planetTypeCount: [Iteration]

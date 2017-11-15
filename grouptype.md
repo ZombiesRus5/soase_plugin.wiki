@@ -2,9 +2,9 @@
  * [[RebellionGroups|Groups]]
  * [[RebellionTemplateType|TemplateType]]
 
- * [[RebellionGroupType| GroupType]]
-   * [[Rebellioncondition| condition]]
-     * [[Rebelliontype|type]]: [[Enumeration]]
+ * [[GroupType| GroupType]]
+   * [[condition| condition]]
+     * [[type|type]]: [[Enumeration]]
        * 
        * Always
        * NoPlanetOwner

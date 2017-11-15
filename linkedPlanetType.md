@@ -1,6 +1,6 @@
 ==References==
- * [[RebellionResearchBoolModifierType|ResearchBoolModifierType]]
- * [[RebellionResearchFloatModifierType|ResearchFloatModifierType]]
+ * [[ResearchBoolModifierType|ResearchBoolModifierType]]
+ * [[ResearchFloatModifierType|ResearchFloatModifierType]]
 
 ==Values==
  * [[RebellionAsteroid|Asteroid]]

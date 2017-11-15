@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionAbility|Ability]]
+ * [[Ability|Ability]]
 
 ==Values==
  * [[RebellionONATTACKORDERISSUED|ONATTACKORDERISSUED]]

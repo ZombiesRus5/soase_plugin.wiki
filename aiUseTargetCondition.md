@@ -1,13 +1,13 @@
-[[RebellionaiUseTargetCondition|aiUseTargetCondition]]: [[Condition]]
+[[aiUseTargetCondition|aiUseTargetCondition]]: [[Condition]]
    * AntimatterExceedsAmount
-     * [[RebellionGenericLevel|onlyAutoCastWhenTargetAntimatterExceedsAmount]]: [[GenericLevel]]
+     * [[GenericLevel|onlyAutoCastWhenTargetAntimatterExceedsAmount]]: [[GenericLevel]]
    * Any
    * HasAbilityInCooldown
    * HasBuff
      * buffType: [[Entity]]
    * HasNoWeapons
    * HullDamageExceedsAmount
-     * [[RebellionGenericLevel|onlyAutoCastWhenTargetHullDamageExceedsAmount]]: [[GenericLevel]]
+     * [[GenericLevel|onlyAutoCastWhenTargetHullDamageExceedsAmount]]: [[GenericLevel]]
    * Invalid
    * IsBoarded
    * IsCapitalShipOrStarbase
@@ -15,4 +15,4 @@
    * IsDifferentRoleType
    * IsNotWeaponDisabled
    * ShieldDamageExceedsAmount
-     * [[RebellionGenericLevel|onlyAutoCastWhenTargetShieldDamageExceedsAmount]]: [[GenericLevel]]
+     * [[GenericLevel|onlyAutoCastWhenTargetShieldDamageExceedsAmount]]: [[GenericLevel]]

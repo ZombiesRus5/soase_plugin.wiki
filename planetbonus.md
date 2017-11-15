@@ -1,4 +1,4 @@
- * [[RebellionPlanetBonus| PlanetBonus]]
+ * [[PlanetBonus| PlanetBonus]]
    * minUpgradeLevelNeeded: [[Integer]]
    * maxUpgradeLevelNeeded: [[Integer]]
    * nameStringID: [[StringInfo]]

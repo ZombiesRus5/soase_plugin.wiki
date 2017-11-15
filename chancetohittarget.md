@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionChanceToHitTarget| ChanceToHitTarget]]
+ * [[ChanceToHitTarget| ChanceToHitTarget]]
    * CAPITALSHIP: [[Decimal]]
    * INTERCEPTOR: [[Decimal]]
    * BOMBER: [[Decimal]]

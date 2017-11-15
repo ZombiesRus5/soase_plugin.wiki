@@ -1,6 +1,6 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionFleetSupplyData| FleetSupplyData]]
+ * [[FleetSupplyData| FleetSupplyData]]
    * fleetSupplyScalar: [[Decimal]]
 

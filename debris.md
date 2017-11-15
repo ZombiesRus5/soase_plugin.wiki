@@ -1,4 +1,4 @@
- * [[RebellionDebris| Debris]]
+ * [[Debris| Debris]]
    * averageLifetime: [[Decimal]]
    * lifetimeVariancePerc: [[Decimal]]
    * minLinearSpeed: [[Decimal]]

@@ -1,11 +1,11 @@
 ==References==
- * [[RebellionPlanetModuleHangarDefense|PlanetModuleHangarDefense]]
- * [[RebellionPlanetModuleRefinery|PlanetModuleRefinery]]
- * [[RebellionPlanetModuleShipFactory|PlanetModuleShipFactory]]
- * [[RebellionPlanetModuleStandard|PlanetModuleStandard]]
- * [[RebellionPlanetModuleTradePort|PlanetModuleTradePort]]
- * [[RebellionPlanetModuleWeaponDefense|PlanetModuleWeaponDefense]]
- * [[RebellionStarBase|StarBase]]
+ * [[PlanetModuleHangarDefense|PlanetModuleHangarDefense]]
+ * [[PlanetModuleRefinery|PlanetModuleRefinery]]
+ * [[PlanetModuleShipFactory|PlanetModuleShipFactory]]
+ * [[PlanetModuleStandard|PlanetModuleStandard]]
+ * [[PlanetModuleTradePort|PlanetModuleTradePort]]
+ * [[PlanetModuleWeaponDefense|PlanetModuleWeaponDefense]]
+ * [[StarBase|StarBase]]
 
 ==Values==
  * [[RebellionNone|None]]

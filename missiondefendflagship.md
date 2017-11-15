@@ -1,3 +1,3 @@
- * [[RebellionMissionDefendFlagship| MissionDefendFlagship]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionDefendFlagship| MissionDefendFlagship]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

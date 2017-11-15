@@ -1,4 +1,4 @@
-[[RebellionaiUseTime|aiUseTime]]: [[Condition]]
+[[aiUseTime|aiUseTime]]: [[Condition]]
    * Anytime
    * Invalid
    * NoEnemyShipsInGravityWell
@@ -14,19 +14,19 @@
    * OnlyWhenDisabled
    * OnlyWhenEnemyFleetWillPrevail
    * OnlyWhenHullDamageExceeds
-     * [[RebellionGenericLevel|onlyAutoCastWhenTotalHullDamageExceedsAmount]]: [[GenericLevel]]
+     * [[GenericLevel|onlyAutoCastWhenTotalHullDamageExceedsAmount]]: [[GenericLevel]]
    * OnlyWhenManyTargetsHaveHullDamage
-     * [[RebellionGenericLevel|onlyAutoCastWhenTotalHullDamageExceedsAmount]]: [[GenericLevel]]
+     * [[GenericLevel|onlyAutoCastWhenTotalHullDamageExceedsAmount]]: [[GenericLevel]]
    * OnlyWhenManyTargetsHaveShieldDamage
    * OnlyWhenManyTargetsHyperspacingTowardsMyGravityWell
    * OnlyWhenManyTargetsInCombatDoNotHaveBuff
-     * [[RebellionGenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
+     * [[GenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
      * buffType: [[Entity]]
    * OnlyWhenManyTargetsInRange
-     * [[RebellionGenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
+     * [[GenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
    * OnlyWhenManyTargetsInRangeOfBank
-     * [[RebellionGenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
-     * [[RebelliononlyAutoCastWhenTargetsInBank|onlyAutoCastWhenTargetsInBank]]: [[Enumeration]]
+     * [[GenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTargetsInBank|onlyAutoCastWhenTargetsInBank]]: [[Enumeration]]
        * FRONT
        * BACK
        * LEFT

@@ -1,4 +1,4 @@
-[[RebellionspawnRequirement|spawnRequirement]]: [[Condition]]
+[[spawnRequirement|spawnRequirement]]: [[Condition]]
    * Timer
      * respawnCount: [[Decimal]]
      * nextSpawnTimeMin: [[Decimal]]

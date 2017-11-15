@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionPlayer|Player]]
 
- * [[RebellionFleet| Fleet]]
-   * [[RebelliondefaultCohesionRange|defaultCohesionRange]]: [[Enumeration]]
+ * [[Fleet| Fleet]]
+   * [[defaultCohesionRange|defaultCohesionRange]]: [[Enumeration]]
      * Near
 

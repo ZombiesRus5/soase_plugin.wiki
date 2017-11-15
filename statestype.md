@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionBrushType|BrushType]]
 
- * [[RebellionStatesType| StatesType]]
+ * [[StatesType| StatesType]]
    * fileName: [[Texture]]
    * pixelBox: [[Position]]
 

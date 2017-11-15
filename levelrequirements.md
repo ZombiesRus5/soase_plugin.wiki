@@ -1,10 +1,10 @@
 ==References==
  * [[RebellionMeshNameInfo|MeshNameInfo]]
 
- * [[RebellionlevelRequirements| levelRequirements]]
+ * [[levelRequirements| levelRequirements]]
    * levelRequirementCount: [Iteration]
-     * [[RebellionlevelRequirement| levelRequirement]]
-       * [[RebellionupgradePropertyType|upgradePropertyType]]: [[Enumeration]]
+     * [[levelRequirement| levelRequirement]]
+       * [[upgradePropertyType|upgradePropertyType]]: [[Enumeration]]
          * CultureMeshLevel
          * TradePortMeshLevel
          * WeaponUpgradeLevel

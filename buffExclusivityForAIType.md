@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionBuff|Buff]]
+ * [[Buff|Buff]]
 
 ==Values==
  * [[RebellionExclusivePerPlayer|ExclusivePerPlayer]]

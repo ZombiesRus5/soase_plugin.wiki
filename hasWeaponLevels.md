@@ -1,5 +1,5 @@
-[[RebellionhasWeaponLevels|hasWeaponLevels]]: [[Condition]]
+[[hasWeaponLevels|hasWeaponLevels]]: [[Condition]]
    * FALSE
    * TRUE
-     * [[RebellionGenericLevel|weaponDamageMult]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|weaponCooldownMult]]: [[GenericLevel]]
+     * [[GenericLevel|weaponDamageMult]]: [[GenericLevel]]
+     * [[GenericLevel|weaponCooldownMult]]: [[GenericLevel]]

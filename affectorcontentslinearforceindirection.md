@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionAffectorContentsLinearForceInDirection| AffectorContentsLinearForceInDirection]]
+ * [[AffectorContentsLinearForceInDirection| AffectorContentsLinearForceInDirection]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * StartTime: [[Decimal]]

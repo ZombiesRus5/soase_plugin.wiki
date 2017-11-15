@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionResearchFloatModifierType|ResearchFloatModifierType]]
+ * [[ResearchFloatModifierType|ResearchFloatModifierType]]
 
 ==Values==
  * [[RebellionArtifactLevel|ArtifactLevel]]

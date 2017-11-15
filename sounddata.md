@@ -1,6 +1,6 @@
- * [[RebellionSounddata| Sounddata]]
+ * [[Sounddata| Sounddata]]
    * numEffects: [Iteration]
-     * [[RebellionSoundEffect|effect]]: [[SoundEffect]]
+     * [[SoundEffect|effect]]: [[SoundEffect]]
    * numMusic: [Iteration]
-     * [[RebellionMusic|music]]: [[Music]]
+     * [[Music|music]]: [[Music]]
 

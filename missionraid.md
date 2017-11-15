@@ -1,3 +1,3 @@
- * [[RebellionMissionRaid| MissionRaid]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionRaid| MissionRaid]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

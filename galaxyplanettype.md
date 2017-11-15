@@ -1,13 +1,13 @@
 ==References==
  * [[RebellionGalaxyStarType|GalaxyStarType]]
 
- * [[RebellionGalaxyPlanetType| GalaxyPlanetType]]
+ * [[GalaxyPlanetType| GalaxyPlanetType]]
    * designName: [[Any]]
    * inGameName: [[Any]]
    * type: [[GalaxyDesign]]
    * pos: [[Position]]
-   * [[RebellionmoveAreaRadius|moveAreaRadius]]: [[Decimal]]
-   * [[RebellionhyperspaceExitRadius|hyperspaceExitRadius]]: [[Decimal]]
+   * [[moveAreaRadius|moveAreaRadius]]: [[Decimal]]
+   * [[hyperspaceExitRadius|hyperspaceExitRadius]]: [[Decimal]]
    * owner: [[Any]]
    * isHomePlanet: [[Boolean]]
    * normalStartUpgradeLevelForPopulation: [[Integer]]
@@ -20,17 +20,17 @@
    * quickStartUpgradeLevelForTacticalModules: [[Integer]]
    * quickStartUpgradeLevelForArtifacts: [[Integer]]
    * quickStartUpgradeLevelForInfrastructure: [[Integer]]
-   * [[RebellionTemplateType|planetItems]]: [[TemplateType]]
+   * [[TemplateType|planetItems]]: [[TemplateType]]
    * spawnProbability: [[Decimal]]
    * useDefaultTemplate: [[Boolean]]
    * entityCount: [[Integer]]
    * asteroidCount: [Iteration]
-     * [[Rebellionasteroid| asteroid]]
+     * [[asteroid| asteroid]]
        * maxRefineryCount: [[Integer]]
        * extractionRate: [[Decimal]]
        * refineryRate: [[Decimal]]
        * pos: [[Orientation]]
-       * [[Rebelliontype|type]]: [[Enumeration]]
+       * [[type|type]]: [[Enumeration]]
          * ResourceAsteroidMetal
          * ResourceAsteroidCrystal
 

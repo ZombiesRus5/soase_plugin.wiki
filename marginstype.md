@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionBrushType|BrushType]]
 
- * [[RebellionMarginsType| MarginsType]]
+ * [[MarginsType| MarginsType]]
    * left: [[Integer]]
    * right: [[Integer]]
    * top: [[Integer]]

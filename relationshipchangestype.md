@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionRelationShipChangesType| RelationShipChangesType]]
+ * [[RelationShipChangesType| RelationShipChangesType]]
    * Trade: [[Decimal]]
    * ExternalVision: [[Decimal]]
    * InternalVision: [[Decimal]]

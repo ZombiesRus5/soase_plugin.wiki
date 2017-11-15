@@ -1,6 +1,6 @@
-[[RebellionweaponEffectOriginType|weaponEffectOriginType]]: [[Condition]]
+[[weaponEffectOriginType|weaponEffectOriginType]]: [[Condition]]
    * Target
-     * [[RebelliontargetCentricEffectPointSpawnInfo| targetCentricEffectPointSpawnInfo]]
-       * [[RebellionspawnType|spawnType]]: [[Condition]]
+     * [[targetCentricEffectPointSpawnInfo| targetCentricEffectPointSpawnInfo]]
+       * [[spawnType|spawnType]]: [[Condition]]
    * Targetter
-     * [[RebellionAttachInfo|weaponEffectAttachInfo]]: [[AttachInfo]]
+     * [[AttachInfo|weaponEffectAttachInfo]]: [[AttachInfo]]

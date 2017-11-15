@@ -1,4 +1,4 @@
- * [[RebellionStr| Str]]
+ * [[Str| Str]]
    * NumStrings: [Iteration]
-     * [[RebellionStringInfo| StringInfo]]
+     * [[StringInfo| StringInfo]]
 

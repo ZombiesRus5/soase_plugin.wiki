@@ -6,6 +6,6 @@
  * [[RebellionTitan|Titan]]
  * [[RebellionWeapon|Weapon]]
 
- * [[RebellionweaponEffectsDef| weaponEffectsDef]]
-   * [[RebellionweaponType|weaponType]]: [[Condition]]
+ * [[weaponEffectsDef| weaponEffectsDef]]
+   * [[weaponType|weaponType]]: [[Condition]]
 

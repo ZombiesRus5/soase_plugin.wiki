@@ -1,4 +1,4 @@
-[[RebellioninstantActionConditionType|instantActionConditionType]]: [[Condition]]
+[[instantActionConditionType|instantActionConditionType]]: [[Condition]]
    * IfFirstSpawnerDoesNotHaveBuff
      * conditionBuffType: [[Entity]]
      * conditionBuffShortName: [[StringInfo]]
@@ -14,7 +14,7 @@
      * conditionBuffShortName: [[StringInfo]]
    * IfOwnerHasDestabilizationProtection
    * IfOwnerHasHullLessThanPerc
-     * [[RebellionGenericLevel|hullPerc]]: [[GenericLevel]]
+     * [[GenericLevel|hullPerc]]: [[GenericLevel]]
    * IfOwnerIsAboutToDie
    * IfOwnerIsFirstPlayerOwnedStarbaseAtOrbitbody
    * IfOwnerIsNotFirstPlayerOwnedStarbaseAtOrbitbody

@@ -1,4 +1,4 @@
-[[RebellionmodifierType|modifierTypeFloat]]: [[Condition]]
+[[modifierType|modifierTypeFloat]]: [[Condition]]
    * AllegianceFromCultureMaxPerc
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
@@ -233,7 +233,7 @@
    * PlanetPopulationCapAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionlinkedPlanetType|linkedPlanetType]]: [[Enumeration]]
+     * [[linkedPlanetType|linkedPlanetType]]: [[Enumeration]]
    * PlanetSlotsCivilianIncrease
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
@@ -246,11 +246,11 @@
    * PlanetUpgradeBuildRateAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionlinkedPlanetUpgradeType|linkedPlanetUpgradeType]]: [[Enumeration]]
+     * [[linkedPlanetUpgradeType|linkedPlanetUpgradeType]]: [[Enumeration]]
    * PlanetUpgradeCostAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionlinkedPlanetUpgradeType|linkedPlanetUpgradeType]]: [[Enumeration]]
+     * [[linkedPlanetUpgradeType|linkedPlanetUpgradeType]]: [[Enumeration]]
    * PopulationGrowthRateAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
@@ -386,35 +386,35 @@
    * WeaponDamageAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionWeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
    * WeaponDamageAdjustmentForEachAlliedPlayerInGravityWell
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionWeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
    * WeaponDamageAdjustmentWhenInFriendlyGravityWell
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionWeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
    * WeaponDamageAdjustmentWhenInGravityWellBeingBombed
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionWeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
    * WeaponIgnoresShieldsAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionWeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
    * WeaponRangeAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionWeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
    * WeaponRateOfFireAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionWeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
    * WeaponRateOfFireAdjustmentWhenInGravityWellBeingBombed
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[RebellionWeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
    * WeaponTargetsPerBankAdjustmentCapitalShipsOrStarbases
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]

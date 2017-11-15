@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionCapitalShip|CapitalShip]]
+ * [[CapitalShip|CapitalShip]]
 
 ==Values==
  * [[RebellionCOLONY|COLONY]]

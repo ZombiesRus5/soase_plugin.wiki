@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionAffectorContentsKillParticlesNearPoint| AffectorContentsKillParticlesNearPoint]]
+ * [[AffectorContentsKillParticlesNearPoint| AffectorContentsKillParticlesNearPoint]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * StartTime: [[Decimal]]

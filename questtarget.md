@@ -1,8 +1,8 @@
 ==References==
  * [[RebellionQuest|Quest]]
 
- * [[RebellionQuestTarget| QuestTarget]]
-   * [[Rebelliontype|type]]: [[Enumeration]]
+ * [[QuestTarget| QuestTarget]]
+   * [[type|type]]: [[Enumeration]]
      * TargetCivilianSlots
      * TargetCreditIncome
      * TargetCrystalIncome

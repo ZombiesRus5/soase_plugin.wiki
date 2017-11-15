@@ -1,7 +1,7 @@
-[[RebellionhasBombingLevels|hasBombingLevels]]: [[Condition]]
+[[hasBombingLevels|hasBombingLevels]]: [[Condition]]
    * FALSE
      * baseDamage: [[Decimal]]
      * basePopulationKilled: [[Decimal]]
    * TRUE
-     * [[RebellionGenericLevel|baseDamage]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|basePopulationKilled]]: [[GenericLevel]]
+     * [[GenericLevel|baseDamage]]: [[GenericLevel]]
+     * [[GenericLevel|basePopulationKilled]]: [[GenericLevel]]

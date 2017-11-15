@@ -1,4 +1,4 @@
- * [[RebellionGalaxy| Galaxy]]
+ * [[Galaxy| Galaxy]]
    * versionNumber: [[Integer]]
    * isBrowsable: [[Boolean]]
    * browsePictureName: [[Any]]
@@ -21,7 +21,7 @@
    * quickStartHomePlanetUpgradeLevel:ArtifactLevel: [[Integer]]
    * quickStartHomePlanetUpgradeLevel:Infrastructure: [[Integer]]
    * recommendedGameTypeCount: [Iteration]
-     * [[RebellionrecommendedGameType|recommendedGameType]]: [[Enumeration]]
+     * [[recommendedGameType|recommendedGameType]]: [[Enumeration]]
        * FFA
        * FiveTeamsOfTwo
        * FiveTeamsOfTwo"
@@ -35,7 +35,7 @@
        * TwoTeamsOfTwo
    * metersPerGalaxyUnit: [[Decimal]]
    * pixelsPerGalaxyUnit: [[Decimal]]
-   * [[RebellionuseRandomGenerator|useRandomGenerator]]: [[Condition]]
+   * [[useRandomGenerator|useRandomGenerator]]: [[Condition]]
    * templates: [Iteration]
-     * [[RebellionTemplateType|template]]: [[TemplateType]]
+     * [[TemplateType|template]]: [[TemplateType]]
 

@@ -1,4 +1,4 @@
-[[RebellionspawnType|spawnType]]: [[Condition]]
+[[spawnType|spawnType]]: [[Condition]]
    * CompletelyRandom
      * minRadius: [[Decimal]]
      * maxRadius: [[Decimal]]

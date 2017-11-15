@@ -1,2 +1,2 @@
- * [[RebellionTrigger| Trigger]]
+ * [[Trigger| Trigger]]
 

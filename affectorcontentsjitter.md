@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionAffectorContentsJitter| AffectorContentsJitter]]
+ * [[AffectorContentsJitter| AffectorContentsJitter]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * StartTime: [[Decimal]]

@@ -1,4 +1,4 @@
-[[RebellionfiringAlignmentType|firingAlignmentType]]: [[Condition]]
+[[firingAlignmentType|firingAlignmentType]]: [[Condition]]
    * Default
    * TiltForward
      * firingTiltAngle: [[Decimal]]

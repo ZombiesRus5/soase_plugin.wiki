@@ -1,4 +1,4 @@
- * [[RebellionEntryVehicle| EntryVehicle]]
+ * [[EntryVehicle| EntryVehicle]]
    * AtmosphereEntryEffectName: [[Particle]]
    * HasSurfaceImpactEffect: [[Boolean]]
    * SurfaceImpactEffectName: [[Particle]]

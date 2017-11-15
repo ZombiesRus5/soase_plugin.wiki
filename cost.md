@@ -16,7 +16,7 @@
  * [[RebellionStarBaseUpgrade|StarBaseUpgrade]]
  * [[RebellionTitan|Titan]]
 
- * [[RebellionCost| Cost]]
+ * [[Cost| Cost]]
    * credits: [[Decimal]]
    * metal: [[Decimal]]
    * crystal: [[Decimal]]

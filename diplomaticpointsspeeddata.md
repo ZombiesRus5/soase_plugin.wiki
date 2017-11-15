@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionDiplomaticPointsSpeedData| DiplomaticPointsSpeedData]]
+ * [[DiplomaticPointsSpeedData| DiplomaticPointsSpeedData]]
    * diplomaticPointsRateSpeedScalar: [[Decimal]]
    * occupyVictoryTimeScalar: [[Decimal]]
 

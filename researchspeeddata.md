@@ -1,6 +1,6 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionResearchSpeedData| ResearchSpeedData]]
+ * [[ResearchSpeedData| ResearchSpeedData]]
    * researchRateGameSpeedScalar: [[Decimal]]
 

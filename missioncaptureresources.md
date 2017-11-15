@@ -1,3 +1,3 @@
- * [[RebellionMissionCaptureResources| MissionCaptureResources]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionCaptureResources| MissionCaptureResources]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

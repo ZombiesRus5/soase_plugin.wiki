@@ -1,3 +1,3 @@
- * [[RebellionMissionBuildMines| MissionBuildMines]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionBuildMines| MissionBuildMines]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

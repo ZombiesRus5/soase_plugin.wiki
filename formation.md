@@ -1,2 +1,2 @@
- * [[RebellionFormation| Formation]]
+ * [[Formation| Formation]]
 

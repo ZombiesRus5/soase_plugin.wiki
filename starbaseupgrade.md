@@ -1,17 +1,17 @@
- * [[RebellionStarBaseUpgrade| StarBaseUpgrade]]
+ * [[StarBaseUpgrade| StarBaseUpgrade]]
    * stageCount: [Iteration]
-     * [[Rebellionstage| stage]]
-       * [[RebellionCost|price]]: [[Cost]]
+     * [[stage| stage]]
+       * [[Cost|price]]: [[Cost]]
        * upgradeTime: [[Decimal]]
        * nameStringID: [[StringInfo]]
        * descStringID: [[StringInfo]]
-       * [[RebellionresearchPrerequisites| researchPrerequisites]]
+       * [[researchPrerequisites| researchPrerequisites]]
        * hudIcon: [[Brush]]
        * smallHudIcon: [[Brush]]
        * infoCardIcon: [[Brush]]
        * upgradePropertyCount: [Iteration]
-         * [[RebellionupgradeProperty| upgradeProperty]]
-           * [[RebellionpropertyType|propertyType]]: [[Enumeration]]
+         * [[upgradeProperty| upgradeProperty]]
+           * [[propertyType|propertyType]]: [[Enumeration]]
              * AbilityALevel
              * AbilityBLevel
              * AbilityCLevel
@@ -37,7 +37,7 @@
              * WeaponUpgradeLevel
            * value: [[Decimal]]
        * upgradeBoolPropertyCount: [Iteration]
-         * [[RebellionupgradeBoolProperty|upgradeBoolProperty]]: [[Enumeration]]
+         * [[upgradeBoolProperty|upgradeBoolProperty]]: [[Enumeration]]
            * CanPreventEnemyColonize
            * CanPreventPlanetLossByBombing
    * xpModifier: [[Decimal]]

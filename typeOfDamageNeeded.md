@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionBuff|Buff]]
+ * [[Buff|Buff]]
 
 ==Values==
  * [[RebellionAFFECTS_ONLY_HULL|AFFECTS_ONLY_HULL]]

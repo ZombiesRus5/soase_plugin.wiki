@@ -1,8 +1,8 @@
 ==References==
- * [[RebellionAbility|Ability]]
- * [[RebellionBuff|Buff]]
- * [[RebellionResearchFloatModifierType|ResearchFloatModifierType]]
- * [[RebellionWeapon|Weapon]]
+ * [[Ability|Ability]]
+ * [[Buff|Buff]]
+ * [[ResearchFloatModifierType|ResearchFloatModifierType]]
+ * [[Weapon|Weapon]]
 
 ==Values==
  * [[RebellionAUTOCANNON|AUTOCANNON]]

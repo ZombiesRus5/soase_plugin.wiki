@@ -1,3 +1,3 @@
- * [[RebellionMissionColonize| MissionColonize]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionColonize| MissionColonize]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

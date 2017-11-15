@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionEmitterContentsSphere| EmitterContentsSphere]]
+ * [[EmitterContentsSphere| EmitterContentsSphere]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * EmitRate: [[Decimal]]

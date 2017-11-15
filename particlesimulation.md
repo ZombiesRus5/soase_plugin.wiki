@@ -1,12 +1,12 @@
 ==References==
  * [[RebellionParticle|Particle]]
 
- * [[RebellionParticleSimulation| ParticleSimulation]]
+ * [[ParticleSimulation| ParticleSimulation]]
    * HasInfiniteLifeTime: [[Boolean]]
    * TotalLifeTime: [[Decimal]]
    * NumEmitters: [Iteration]
-     * [[RebellionEmitterType|EmitterType]]: [[Condition]]
+     * [[EmitterType|EmitterType]]: [[Condition]]
    * NumAffectors: [Iteration]
-     * [[RebellionAffectorType|AffectorType]]: [[Condition]]
+     * [[AffectorType|AffectorType]]: [[Condition]]
    * length: [[Decimal]]
 

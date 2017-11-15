@@ -1,7 +1,7 @@
- * [[RebellionQuest| Quest]]
+ * [[Quest| Quest]]
    * titleStringId: [[StringInfo]]
    * infoCardDescStringId: [[StringInfo]]
-   * [[RebellionquestType|questType]]: [[Enumeration]]
+   * [[questType|questType]]: [[Enumeration]]
      * BombAnyPlanet
      * GiveResources
      * KillCapitalShips
@@ -13,12 +13,12 @@
    * relationshipDecayRate: [[Decimal]]
    * happinessChangeForSuccess: [[Decimal]]
    * happinessChangeForFailure: [[Decimal]]
-   * [[RebellionCost|reward]]: [[Cost]]
-   * [[RebellionCost|priceDemanded]]: [[Cost]]
+   * [[Cost|reward]]: [[Cost]]
+   * [[Cost|priceDemanded]]: [[Cost]]
    * valueToKill: [[Decimal]]
    * numReceiverConstraints: [Iteration]
-     * [[RebellionQuestTarget|ReceiverConstraint]]: [[QuestTarget]]
+     * [[QuestTarget|ReceiverConstraint]]: [[QuestTarget]]
    * numTargetConstraints: [Iteration]
-     * [[RebellionQuestTarget|TargetConstraint]]: [[QuestTarget]]
+     * [[QuestTarget|TargetConstraint]]: [[QuestTarget]]
    * weight: [[Decimal]]
 

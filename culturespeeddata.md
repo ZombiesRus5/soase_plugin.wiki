@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionCultureSpeedData| CultureSpeedData]]
+ * [[CultureSpeedData| CultureSpeedData]]
    * cultureConnectionReferenceLength: [[Decimal]]
    * allegianceShiftRateScalar: [[Decimal]]
 

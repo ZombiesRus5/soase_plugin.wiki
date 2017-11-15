@@ -1,21 +1,21 @@
-[[RebellionAffectorType|AffectorType]]: [[Condition]]
+[[AffectorType|AffectorType]]: [[Condition]]
    * ColorOscillator
-     * [[RebellionAffectorContentsColorOscillator|AffectorContents]]: [[AffectorContentsColorOscillator]]
+     * [[AffectorContentsColorOscillator|AffectorContents]]: [[AffectorContentsColorOscillator]]
    * Drag
-     * [[RebellionAffectorContentsDrag|AffectorContents]]: [[AffectorContentsDrag]]
+     * [[AffectorContentsDrag|AffectorContents]]: [[AffectorContentsDrag]]
    * Fade
-     * [[RebellionAffectorContentsFade|AffectorContents]]: [[AffectorContentsFade]]
+     * [[AffectorContentsFade|AffectorContents]]: [[AffectorContentsFade]]
    * Jitter
-     * [[RebellionAffectorContentsJitter|AffectorContents]]: [[AffectorContentsJitter]]
+     * [[AffectorContentsJitter|AffectorContents]]: [[AffectorContentsJitter]]
    * KillParticlesNearPoint
-     * [[RebellionAffectorContentsKillParticlesNearPoint|AffectorContents]]: [[AffectorContentsKillParticlesNearPoint]]
+     * [[AffectorContentsKillParticlesNearPoint|AffectorContents]]: [[AffectorContentsKillParticlesNearPoint]]
    * LinearForceInDirection
-     * [[RebellionAffectorContentsLinearForceInDirection|AffectorContents]]: [[AffectorContentsLinearForceInDirection]]
+     * [[AffectorContentsLinearForceInDirection|AffectorContents]]: [[AffectorContentsLinearForceInDirection]]
    * LinearForceToPoint
-     * [[RebellionAffectorContentsLinearForceToPoint|AffectorContents]]: [[AffectorContentsLinearForceToPoint]]
+     * [[AffectorContentsLinearForceToPoint|AffectorContents]]: [[AffectorContentsLinearForceToPoint]]
    * LinearInflate
-     * [[RebellionAffectorContentsLinearInflate|AffectorContents]]: [[AffectorContentsLinearInflate]]
+     * [[AffectorContentsLinearInflate|AffectorContents]]: [[AffectorContentsLinearInflate]]
    * RotateAboutAxis
-     * [[RebellionAffectorContentsRotateAboutAxis|AffectorContents]]: [[AffectorContentsRotateAboutAxis]]
+     * [[AffectorContentsRotateAboutAxis|AffectorContents]]: [[AffectorContentsRotateAboutAxis]]
    * SizeOscillator
-     * [[RebellionAffectorContentsSizeOscillator|AffectorContents]]: [[AffectorContentsSizeOscillator]]
+     * [[AffectorContentsSizeOscillator|AffectorContents]]: [[AffectorContentsSizeOscillator]]

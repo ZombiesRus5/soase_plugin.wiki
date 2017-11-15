@@ -2,8 +2,8 @@
  * [[RebellionAbility|Ability]]
  * [[RebellionBuff|Buff]]
 
- * [[RebellioneffectInfo| effectInfo]]
-   * [[RebellionAttachInfo|effectAttachInfo]]: [[AttachInfo]]
+ * [[effectInfo| effectInfo]]
+   * [[AttachInfo|effectAttachInfo]]: [[AttachInfo]]
    * smallEffectName: [[Particle]]
    * mediumEffectName: [[Particle]]
    * largeEffectName: [[Particle]]

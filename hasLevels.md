@@ -1,4 +1,4 @@
-[[RebellionhasLevels|hasLevels]]: [[Condition]]
+[[hasLevels|hasLevels]]: [[Condition]]
    * FALSE
      * ExperiencePointsForDestroying: [[Decimal]]
      * MaxHullPoints: [[Decimal]]
@@ -8,10 +8,10 @@
      * BaseArmorPoints: [[Decimal]]
      * maxMitigation: [[Decimal]]
    * TRUE
-     * [[RebellionGenericLevel|ExperiencePointsForDestroying]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|MaxHullPoints]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|MaxShieldPoints]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|HullPointRestoreRate]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|ShieldPointRestoreRate]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|BaseArmorPoints]]: [[GenericLevel]]
-     * [[RebellionGenericLevel|maxMitigation]]: [[GenericLevel]]
+     * [[GenericLevel|ExperiencePointsForDestroying]]: [[GenericLevel]]
+     * [[GenericLevel|MaxHullPoints]]: [[GenericLevel]]
+     * [[GenericLevel|MaxShieldPoints]]: [[GenericLevel]]
+     * [[GenericLevel|HullPointRestoreRate]]: [[GenericLevel]]
+     * [[GenericLevel|ShieldPointRestoreRate]]: [[GenericLevel]]
+     * [[GenericLevel|BaseArmorPoints]]: [[GenericLevel]]
+     * [[GenericLevel|maxMitigation]]: [[GenericLevel]]

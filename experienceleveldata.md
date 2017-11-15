@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionExperienceLevelData| ExperienceLevelData]]
+ * [[ExperienceLevelData| ExperienceLevelData]]
    * ExperienceNeededForNextLevel: [[Decimal]]
    * ExperienceGainedForDestroying: [[Decimal]]
    * UpgradePriceForNextLevel: [[Decimal]]

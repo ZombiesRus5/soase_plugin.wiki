@@ -1,4 +1,4 @@
- * [[RebellionExplosiondata| Explosiondata]]
+ * [[Explosiondata| Explosiondata]]
    * explosionEffectGroupCount: [Iteration]
-     * [[RebellionExplosionEffectGroupType|explosionEffectGroup]]: [[ExplosionEffectGroupType]]
+     * [[ExplosionEffectGroupType|explosionEffectGroup]]: [[ExplosionEffectGroupType]]
 

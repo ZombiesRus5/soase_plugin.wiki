@@ -1,5 +1,5 @@
- * [[RebellionPipCloud| PipCloud]]
-   * [[RebellionpipCloudType|pipCloudType]]: [[Enumeration]]
+ * [[PipCloud| PipCloud]]
+   * [[pipCloudType|pipCloudType]]: [[Enumeration]]
      * EnemyShips
      * FriendlyShips
      * Modules

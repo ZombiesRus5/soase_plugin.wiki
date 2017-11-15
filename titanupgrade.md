@@ -1,16 +1,16 @@
- * [[RebellionTitanUpgrade| TitanUpgrade]]
+ * [[TitanUpgrade| TitanUpgrade]]
    * stageCount: [Iteration]
-     * [[Rebellionstage| stage]]
+     * [[stage| stage]]
        * nameStringID: [[StringInfo]]
        * descStringID: [[StringInfo]]
-       * [[RebellionresearchPrerequisites| researchPrerequisites]]
+       * [[researchPrerequisites| researchPrerequisites]]
        * levelRequirement: [[Integer]]
        * hudIcon: [[Brush]]
        * smallHudIcon: [[Brush]]
        * infoCardIcon: [[Brush]]
        * upgradePropertyCount: [Iteration]
-         * [[RebellionupgradeProperty| upgradeProperty]]
-           * [[RebellionpropertyType|propertyType]]: [[Enumeration]]
+         * [[upgradeProperty| upgradeProperty]]
+           * [[propertyType|propertyType]]: [[Enumeration]]
              * AbilityALevel
              * AbilityBLevel
              * AbilityCLevel
@@ -27,7 +27,7 @@
              * WeaponDamage
            * value: [[Decimal]]
        * upgradeBoolPropertyCount: [Iteration]
-         * [[RebellionupgradeBoolProperty|upgradeBoolProperty]]: [[Enumeration]]
+         * [[upgradeBoolProperty|upgradeBoolProperty]]: [[Enumeration]]
            * CanPreventEnemyColonize
            * CanPreventPlanetLossByBombing
 

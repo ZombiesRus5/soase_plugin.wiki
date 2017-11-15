@@ -1,6 +1,6 @@
-[[RebellioncriteriaType|criteriaType]]: [[Condition]]
+[[criteriaType|criteriaType]]: [[Condition]]
    * None
    * Research
-     * [[RebellionresearchPrerequisites|prerequisites]]: [[researchPrerequisites]]
+     * [[researchPrerequisites|prerequisites]]: [[researchPrerequisites]]
    * StarBaseUpgradeLevel
-     * [[RebellionlevelRequirements| levelRequirements]]
+     * [[levelRequirements| levelRequirements]]

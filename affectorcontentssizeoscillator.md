@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionAffectorContentsSizeOscillator| AffectorContentsSizeOscillator]]
+ * [[AffectorContentsSizeOscillator| AffectorContentsSizeOscillator]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * StartTime: [[Decimal]]

@@ -1,3 +1,3 @@
- * [[RebellionParticle| Particle]]
-   * [[RebellionParticleSimulation| ParticleSimulation]]
+ * [[Particle| Particle]]
+   * [[ParticleSimulation| ParticleSimulation]]
 

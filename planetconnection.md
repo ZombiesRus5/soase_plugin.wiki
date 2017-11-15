@@ -1,2 +1,2 @@
- * [[RebellionPlanetConnection| PlanetConnection]]
+ * [[PlanetConnection| PlanetConnection]]
 

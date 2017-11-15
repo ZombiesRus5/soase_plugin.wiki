@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionPlanet|Planet]]
 
- * [[RebellionAsteroidSetup| AsteroidSetup]]
+ * [[AsteroidSetup| AsteroidSetup]]
    * minCount: [[Integer]]
    * maxCount: [[Integer]]
    * extractionRate: [[Decimal]]

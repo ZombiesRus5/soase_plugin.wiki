@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionAffectorContentsLinearInflate| AffectorContentsLinearInflate]]
+ * [[AffectorContentsLinearInflate| AffectorContentsLinearInflate]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * StartTime: [[Decimal]]

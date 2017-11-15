@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
 
- * [[RebellionPlayerType| PlayerType]]
+ * [[PlayerType| PlayerType]]
    * designName: [[Any]]
    * inGameName: [[Any]]
    * overrideRaceName: [[Any]]

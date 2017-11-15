@@ -1,12 +1,12 @@
 ==References==
  * [[RebellionRandomeventdefs|Randomeventdefs]]
 
- * [[RebellionRandomEventDefType| RandomEventDefType]]
+ * [[RandomEventDefType| RandomEventDefType]]
    * id: [[Any]]
    * nameID: [[StringInfo]]
    * warningID: [[StringInfo]]
-   * [[RebellionspawnType|spawnType]]: [[Condition]]
-   * [[RebellionplayerOwnerType|playerOwnerType]]: [[Enumeration]]
+   * [[spawnType|spawnType]]: [[Condition]]
+   * [[playerOwnerType|playerOwnerType]]: [[Enumeration]]
      * Invalid
      * LocationOwner
      * MadVasari
@@ -14,7 +14,7 @@
      * Occupation
      * Pirate
      * Rebel
-   * [[RebellionspawnLocation|spawnLocation]]: [[Enumeration]]
+   * [[spawnLocation|spawnLocation]]: [[Enumeration]]
      * AllLocations
      * Invalid
      * RandomLocation
@@ -26,6 +26,6 @@
      * TriggerLocation
    * excludedSpawnLocationCount: [Iteration]
      * excludedSpawnLocation: [[Entity]]
-   * [[RebellionspawnRequirement|spawnRequirement]]: [[Condition]]
+   * [[spawnRequirement|spawnRequirement]]: [[Condition]]
    * spawnWeight: [[Decimal]]
 

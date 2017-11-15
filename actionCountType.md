@@ -1,4 +1,4 @@
-[[RebellionactionCountType|actionCountType]]: [[Condition]]
+[[actionCountType|actionCountType]]: [[Condition]]
    * Finite
-     * [[RebellionGenericLevel|actionCount]]: [[GenericLevel]]
+     * [[GenericLevel|actionCount]]: [[GenericLevel]]
    * Infinite

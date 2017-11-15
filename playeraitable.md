@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionPlayerAITable| PlayerAITable]]
+ * [[PlayerAITable| PlayerAITable]]
    * BuildShip: [[Integer]]
    * BuildModuleTactical: [[Integer]]
    * BuildModuleCivilian: [[Integer]]

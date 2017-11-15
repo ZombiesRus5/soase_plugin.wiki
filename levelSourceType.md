@@ -1,7 +1,7 @@
-[[RebellionlevelSourceType|levelSourceType]]: [[Condition]]
+[[levelSourceType|levelSourceType]]: [[Condition]]
    * FixedLevel0
    * Intrinsic
-     * [[RebellionGenericLevel|minExperienceLevelRequired]]: [[GenericLevel]]
+     * [[GenericLevel|minExperienceLevelRequired]]: [[GenericLevel]]
    * ResearchStartsAt0
      * improveSourceResearchSubject: [[Entity]]
    * ResearchWithBase
@@ -10,14 +10,14 @@
    * ResearchWithoutBase
      * improveSourceResearchSubject: [[Entity]]
    * StarBaseUpgradeLevel
-     * [[RebellionsourcePropertyType|sourcePropertyType]]: [[Enumeration]]
+     * [[sourcePropertyType|sourcePropertyType]]: [[Enumeration]]
        * AbilityALevel
        * AbilityBLevel
        * AbilityCLevel
        * AbilityDLevel
        * AbilityELevel
    * TitanUpgradeLevel
-     * [[RebellionsourcePropertyType|sourcePropertyType]]: [[Enumeration]]
+     * [[sourcePropertyType|sourcePropertyType]]: [[Enumeration]]
        * AbilityALevel
        * AbilityBLevel
        * AbilityCLevel

@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionResourceAsteroid|ResourceAsteroid]]
+ * [[ResourceAsteroid|ResourceAsteroid]]
 
 ==Values==
  * [[RebellionCrystal|Crystal]]

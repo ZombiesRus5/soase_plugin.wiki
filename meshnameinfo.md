@@ -11,7 +11,7 @@
  * [[RebellionStarBase|StarBase]]
  * [[RebellionTitan|Titan]]
 
- * [[RebellionMeshNameInfo| MeshNameInfo]]
+ * [[MeshNameInfo| MeshNameInfo]]
    * meshName: [[Mesh]]
-   * [[RebellioncriteriaType|criteriaType]]: [[Condition]]
+   * [[criteriaType|criteriaType]]: [[Condition]]
 

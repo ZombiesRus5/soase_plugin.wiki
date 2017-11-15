@@ -1,5 +1,5 @@
 ==References==
- * [[RebelliontargetFilter|targetFilter]]
+ * [[targetFilter|targetFilter]]
 
 ==Values==
  * [[RebellionAllied|Allied]]

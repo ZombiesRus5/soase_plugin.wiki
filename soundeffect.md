@@ -1,8 +1,8 @@
 ==References==
  * [[RebellionSounddata|Sounddata]]
 
- * [[RebellionSoundEffect| SoundEffect]]
+ * [[SoundEffect| SoundEffect]]
    * name: [[Any]]
    * fileName: [[SoundFile]]
-   * [[Rebelliontype|type]]: [[Condition]]
+   * [[type|type]]: [[Condition]]
 

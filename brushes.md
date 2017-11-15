@@ -1,5 +1,5 @@
- * [[RebellionBrushes| Brushes]]
+ * [[Brushes| Brushes]]
    * onlyLoadOnDemand: [[Boolean]]
    * brushCount: [Iteration]
-     * [[RebellionBrushType|brush]]: [[BrushType]]
+     * [[BrushType|brush]]: [[BrushType]]
 

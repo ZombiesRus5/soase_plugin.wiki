@@ -1,5 +1,5 @@
- * [[RebellionResourceAsteroid| ResourceAsteroid]]
-   * [[Rebellionresource|resource]]: [[Enumeration]]
+ * [[ResourceAsteroid| ResourceAsteroid]]
+   * [[resource|resource]]: [[Enumeration]]
    * hudIcon: [[Brush]]
    * smallHudIcon: [[Brush]]
    * infoCardIcon: [[Brush]]

@@ -5,7 +5,7 @@
  * [[RebellionFrigate|Frigate]]
  * [[RebellionTitan|Titan]]
 
- * [[RebellionGenericLevel| GenericLevel]]
+ * [[GenericLevel| GenericLevel]]
    * Level:0: [[Decimal]]
    * Level:1: [[Decimal]]
    * Level:2: [[Decimal]]

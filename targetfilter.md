@@ -2,13 +2,13 @@
  * [[RebellionAbility|Ability]]
  * [[RebellionBuff|Buff]]
 
- * [[RebelliontargetFilter| targetFilter]]
+ * [[targetFilter| targetFilter]]
    * numOwnerships: [Iteration]
-     * [[Rebellionownership|ownership]]: [[Enumeration]]
+     * [[ownership|ownership]]: [[Enumeration]]
    * numObjects: [Iteration]
-     * [[Rebellionobject|object]]: [[Enumeration]]
+     * [[object|object]]: [[Enumeration]]
    * numSpaces: [Iteration]
-     * [[Rebellionspace|space]]: [[Enumeration]]
+     * [[space|space]]: [[Enumeration]]
    * numConstraints: [Iteration]
-     * [[Rebellionconstraint|constraint]]: [[Enumeration]]
+     * [[constraint|constraint]]: [[Enumeration]]
 

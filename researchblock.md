@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionPlayer|Player]]
 
- * [[RebellionResearchBlock| ResearchBlock]]
+ * [[ResearchBlock| ResearchBlock]]
    * area: [[Position]]
    * backdrop: [[Brush]]
    * tierIndicatorBackdrop: [[Brush]]

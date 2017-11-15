@@ -2,7 +2,7 @@
  * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
  * [[RebellionPlanetItemTypeCount|PlanetItemTypeCount]]
 
- * [[RebellionEntityDesign| EntityDesign]]
+ * [[EntityDesign| EntityDesign]]
    * designName: [[Any]]
    * entityDefName: [[Entity]]
 

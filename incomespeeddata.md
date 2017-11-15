@@ -1,6 +1,6 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionIncomeSpeedData| IncomeSpeedData]]
+ * [[IncomeSpeedData| IncomeSpeedData]]
    * incomeRateGameSpeedScalar: [[Decimal]]
 

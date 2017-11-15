@@ -1,18 +1,18 @@
-[[RebellioninstantActionTriggerType|instantActionTriggerType]]: [[Condition]]
+[[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
    * AlwaysPerform
    * OnAbilityUsed
    * OnBuffFinish
    * OnChance
-     * [[RebellionGenericLevel|buffApplyChance]]: [[GenericLevel]]
+     * [[GenericLevel|buffApplyChance]]: [[GenericLevel]]
    * OnCondition
-     * [[RebellioninstantActionConditionType|instantActionConditionType]]: [[Condition]]
+     * [[instantActionConditionType|instantActionConditionType]]: [[Condition]]
    * OnDamageTaken
-     * [[RebelliondamageType|damageType]]: [[Enumeration]]
+     * [[damageType|damageType]]: [[Enumeration]]
    * OnDelay
      * delayTime: [[Decimal]]
    * OnHyperspaceExit
    * OnOwnerDeath
    * OnWeaponFired
      * numWeaponClasses: [Iteration]
-       * [[RebellionWeaponClassType|weaponClassForWeaponPassive]]: [[Enumeration]]
-     * [[RebellionGenericLevel|passiveWeaponEffectChance]]: [[GenericLevel]]
+       * [[WeaponClassType|weaponClassForWeaponPassive]]: [[Enumeration]]
+     * [[GenericLevel|passiveWeaponEffectChance]]: [[GenericLevel]]

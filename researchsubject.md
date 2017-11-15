@@ -1,13 +1,13 @@
- * [[RebellionResearchSubject| ResearchSubject]]
+ * [[ResearchSubject| ResearchSubject]]
    * hudIcon: [[Brush]]
    * smallHudIcon: [[Brush]]
    * infoCardIcon: [[Brush]]
    * NameStringID: [[StringInfo]]
    * DescriptionStringID: [[StringInfo]]
-   * [[RebellionresearchWindowLocation| researchWindowLocation]]
+   * [[researchWindowLocation| researchWindowLocation]]
      * block: [[Integer]]
      * pos: [[Position]]
-   * [[RebellionResearchField|ResearchField]]: [[Enumeration]]
+   * [[ResearchField|ResearchField]]: [[Enumeration]]
      * Artifact
      * Combat
      * Defense
@@ -16,20 +16,20 @@
      * NonCombat
      * PactBonus
      * ResearchUnlock
-   * [[RebellionresearchPrerequisites|Prerequisites]]: [[researchPrerequisites]]
+   * [[researchPrerequisites|Prerequisites]]: [[researchPrerequisites]]
    * MinimumArtifactLevel: [[Integer]]
    * BaseUpgradeTime: [[Decimal]]
    * PerLevelUpgradeTime: [[Decimal]]
-   * [[RebellionCost|BaseCost]]: [[Cost]]
-   * [[RebellionCost|PerLevelCostIncrease]]: [[Cost]]
+   * [[Cost|BaseCost]]: [[Cost]]
+   * [[Cost|PerLevelCostIncrease]]: [[Cost]]
    * Tier: [[Integer]]
    * onlyWorksIfTierLabsExist: [[Boolean]]
    * MaxNumResearchLevels: [[Integer]]
    * priority: [[Decimal]]
    * researchBoolModifiers: [Iteration]
-     * [[RebellionResearchBoolModifierType|researchModifier]]: [[ResearchBoolModifierType]]
+     * [[ResearchBoolModifierType|researchModifier]]: [[ResearchBoolModifierType]]
    * researchFloatModifiers: [Iteration]
-     * [[RebellionResearchFloatModifierType|researchModifier]]: [[ResearchFloatModifierType]]
+     * [[ResearchFloatModifierType|researchModifier]]: [[ResearchFloatModifierType]]
    * artifactPicture: [[Brush]]
    * uniqueOverlayBrush: [[Brush]]
    * dlcId: [[Integer]]

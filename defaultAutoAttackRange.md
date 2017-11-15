@@ -1,13 +1,13 @@
 ==References==
- * [[RebellionCapitalShip|CapitalShip]]
- * [[RebellionCosmetic|Cosmetic]]
- * [[RebellionFighter|Fighter]]
- * [[RebellionFrigate|Frigate]]
- * [[RebellionPlanetModuleHangarDefense|PlanetModuleHangarDefense]]
- * [[RebellionPlanetModuleWeaponDefense|PlanetModuleWeaponDefense]]
- * [[RebellionSquad|Squad]]
- * [[RebellionStarBase|StarBase]]
- * [[RebellionTitan|Titan]]
+ * [[CapitalShip|CapitalShip]]
+ * [[Cosmetic|Cosmetic]]
+ * [[Fighter|Fighter]]
+ * [[Frigate|Frigate]]
+ * [[PlanetModuleHangarDefense|PlanetModuleHangarDefense]]
+ * [[PlanetModuleWeaponDefense|PlanetModuleWeaponDefense]]
+ * [[Squad|Squad]]
+ * [[StarBase|StarBase]]
+ * [[Titan|Titan]]
 
 ==Values==
  * [[RebellionNone|None]]

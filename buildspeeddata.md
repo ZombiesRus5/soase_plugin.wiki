@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionBuildSpeedData| BuildSpeedData]]
+ * [[BuildSpeedData| BuildSpeedData]]
    * shipBuildRateGameSpeedScalar: [[Decimal]]
    * moduleBuildRateGameSpeedScalar: [[Decimal]]
 

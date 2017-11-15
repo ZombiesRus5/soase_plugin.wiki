@@ -1,3 +1,3 @@
- * [[RebellionMissionExplore| MissionExplore]]
-   * [[RebellionmissionType|missionType]]: [[Enumeration]]
+ * [[MissionExplore| MissionExplore]]
+   * [[missionType|missionType]]: [[Enumeration]]
 

@@ -3,10 +3,10 @@
  * [[RebellionGalaxyPlanetType|GalaxyPlanetType]]
  * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
 
- * [[RebellionTemplateType| TemplateType]]
+ * [[TemplateType| TemplateType]]
    * templateName: [[Any]]
    * subTemplates: [Iteration]
      * template: [[GalaxyTemplate]]
    * groups: [Iteration]
-     * [[RebellionGroupType|group]]: [[GroupType]]
+     * [[GroupType|group]]: [[GroupType]]
 

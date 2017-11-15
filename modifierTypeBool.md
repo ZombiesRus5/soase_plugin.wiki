@@ -1,4 +1,4 @@
-[[RebellionmodifierType|modifierTypeBool]]: [[Condition]]
+[[modifierType|modifierTypeBool]]: [[Condition]]
    * AllowAlliesToUsePhaseGates
    * AllowGalaxyTravel
    * AllowMissionOffers
@@ -32,7 +32,7 @@
    * JumpBlockerImmune
    * PirateRaidsOneLevelLower
    * PlanetIsColonizable
-     * [[RebellionlinkedPlanetType|linkedPlanetType]]: [[Enumeration]]
+     * [[linkedPlanetType|linkedPlanetType]]: [[Enumeration]]
    * PlanetsDetectedByCulture
    * RemoveRacialRelationPenalty
    * ResearchVictory
@@ -43,5 +43,5 @@
    * StarBasesCanHyperspaceOnlyToPhaseNodes
    * StripPlanetsOnScuttle
    * UnlockPact
-     * [[RebellionallianceType|allianceType]]: [[Enumeration]]
+     * [[allianceType|allianceType]]: [[Enumeration]]
      * pactUnlockEntityDefName: [[Entity]]

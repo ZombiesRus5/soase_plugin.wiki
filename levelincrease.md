@@ -3,7 +3,7 @@
  * [[RebellionCosmetic|Cosmetic]]
  * [[RebellionTitan|Titan]]
 
- * [[RebellionLevelIncrease| LevelIncrease]]
+ * [[LevelIncrease| LevelIncrease]]
    * StartValue: [[Decimal]]
    * ValueIncreasePerLevel: [[Decimal]]
 

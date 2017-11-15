@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionShipPhysicsSpeedData| ShipPhysicsSpeedData]]
+ * [[ShipPhysicsSpeedData| ShipPhysicsSpeedData]]
    * shipLinearMaxSpeedGameSpeedScalar: [[Decimal]]
    * shipLinearAccelerationGameSpeedScalar: [[Decimal]]
    * shipLinearDecelerationGameSpeedScalar: [[Decimal]]

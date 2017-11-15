@@ -1,16 +1,16 @@
-[[RebellionfinishConditionType|finishConditionType]]: [[Condition]]
+[[finishConditionType|finishConditionType]]: [[Condition]]
    * AbilityUsed
    * AllOnDelayInstantActionsDone
    * AllPeriodicActionsDone
    * AntiMatterDepleted
    * AnyOnConditionInstantActionDone
    * DamageTaken
-     * [[RebellionGenericLevel|damageNeeded]]: [[GenericLevel]]
-     * [[RebelliontypeOfDamageNeeded|typeOfDamageNeeded]]: [[Enumeration]]
+     * [[GenericLevel|damageNeeded]]: [[GenericLevel]]
+     * [[typeOfDamageNeeded|typeOfDamageNeeded]]: [[Enumeration]]
    * EnterHyperspace
    * ExitHyperspace
    * FightersKilled
-     * [[RebellionGenericLevel|fightersKilled]]: [[GenericLevel]]
+     * [[GenericLevel|fightersKilled]]: [[GenericLevel]]
    * FirstSpawnerNoLongerHasBuff
      * buffTypeToQuery: [[Entity]]
    * Invalid
@@ -20,12 +20,12 @@
    * OutOfRange
    * OwnerChanged
    * OwnerHullAbovePerc
-     * [[RebellionGenericLevel|hullPercent]]: [[GenericLevel]]
+     * [[GenericLevel|hullPercent]]: [[GenericLevel]]
    * OwnerIsFriendlyToFirstSpawner
    * OwnerNoLongerHasBuff
      * buffTypeToQuery: [[Entity]]
    * ResearchNotMet
-     * [[RebellionresearchPrerequisites| researchPrerequisites]]
+     * [[researchPrerequisites| researchPrerequisites]]
    * ShieldFailure
    * TargetConstructionCannotBeUpdated
    * TargetIsConstructed
@@ -34,4 +34,4 @@
    * TargetOwnerIsHostile
    * TargetOwnerIsNeutral
    * TimeElapsed
-     * [[RebellionGenericLevel|time]]: [[GenericLevel]]
+     * [[GenericLevel|time]]: [[GenericLevel]]

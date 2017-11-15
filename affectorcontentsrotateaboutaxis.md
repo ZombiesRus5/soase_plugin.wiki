@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionParticleSimulation|ParticleSimulation]]
 
- * [[RebellionAffectorContentsRotateAboutAxis| AffectorContentsRotateAboutAxis]]
+ * [[AffectorContentsRotateAboutAxis| AffectorContentsRotateAboutAxis]]
    * Name: [[Any]]
    * Enabled: [[Boolean]]
    * StartTime: [[Decimal]]

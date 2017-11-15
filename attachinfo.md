@@ -3,6 +3,6 @@
  * [[RebellionBuff|Buff]]
  * [[RebellioneffectInfo|effectInfo]]
 
- * [[RebellionAttachInfo| AttachInfo]]
-   * [[RebellionattachType|attachType]]: [[Condition]]
+ * [[AttachInfo| AttachInfo]]
+   * [[attachType|attachType]]: [[Condition]]
 

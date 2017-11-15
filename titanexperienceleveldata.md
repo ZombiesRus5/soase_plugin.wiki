@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionGameplayConstants|GameplayConstants]]
 
- * [[RebellionTitanExperienceLevelData| TitanExperienceLevelData]]
+ * [[TitanExperienceLevelData| TitanExperienceLevelData]]
    * ExperienceNeededForNextLevel: [[Decimal]]
    * ExperienceGainedForDestroying: [[Decimal]]
 

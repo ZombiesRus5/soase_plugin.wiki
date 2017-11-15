@@ -1,4 +1,4 @@
-[[RebellionattachType|attachType]]: [[Condition]]
+[[attachType|attachType]]: [[Condition]]
    * Ability
      * abilityIndex: [[Integer]]
    * Above

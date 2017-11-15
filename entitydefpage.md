@@ -1,7 +1,7 @@
 ==References==
  * [[RebellionPlayer|Player]]
 
- * [[RebellionEntityDefPage| EntityDefPage]]
+ * [[EntityDefPage| EntityDefPage]]
    * count: [Iteration]
      * entityDefName: [[Entity]]
 
