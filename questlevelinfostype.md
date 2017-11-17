@@ -1,7 +1,7 @@
 ==References==
- * [[RebellionGameplayConstants|GameplayConstants]]
+ * [[GameplayConstants|GameplayConstants]]
 
  * [[QuestLevelInfosType| QuestLevelInfosType]]
-   * QuestDefNameCount: [Iteration]
+   * QuestDefNameCount: [[Iteration]]
      * QuestDefName: [[Entity]]
 

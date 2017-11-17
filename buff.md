@@ -6,22 +6,22 @@
    * [[buffExclusivityForAIType|buffExclusivityForAIType]]: [[Enumeration]]
    * isInterruptable: [[Boolean]]
    * isChannelling: [[Boolean]]
-   * numInstantActions: [Iteration]
+   * numInstantActions: [[Iteration]]
      * [[instantAction| instantAction]]
        * [[buffInstantActionType|buffInstantActionType]]: [[Condition]]
-   * numPeriodicActions: [Iteration]
+   * numPeriodicActions: [[Iteration]]
      * [[periodicAction| periodicAction]]
        * [[actionCountType|actionCountType]]: [[Condition]]
        * [[GenericLevel|actionIntervalTime]]: [[GenericLevel]]
        * [[buffInstantActionType|buffInstantActionType]]: [[Condition]]
-   * numOverTimeActions: [Iteration]
+   * numOverTimeActions: [[Iteration]]
      * [[overTimeAction| overTimeAction]]
        * [[buffOverTimeActionType|buffOverTimeActionType]]: [[Condition]]
-   * numEntityModifiers: [Iteration]
+   * numEntityModifiers: [[Iteration]]
      * [[entityModifier| entityModifier]]
        * [[buffEntityModifierType|buffEntityModifierType]]: [[Enumeration]]
        * [[GenericLevel|value]]: [[GenericLevel]]
-   * numEntityBoolModifiers: [Iteration]
+   * numEntityBoolModifiers: [[Iteration]]
      * [[entityBoolModifier|entityBoolModifier]]: [[Enumeration]]
        * ActivelyBeingConstructed
        * Boarded
@@ -61,7 +61,7 @@
        * PhaseOut
        * ProxySensor
        * WeaponsDealNoDamage
-   * numFinishConditions: [Iteration]
+   * numFinishConditions: [[Iteration]]
      * [[finishCondition| finishCondition]]
        * [[finishConditionType|finishConditionType]]: [[Condition]]
 

@@ -2,6 +2,6 @@
  * [[Frigate|Frigate]]
 
 ==Values==
- * [[RebellionTradeCredits|TradeCredits]]
- * [[RebellionRefineryResources|RefineryResources]]
- * [[RebellionInvalid|Invalid]]
+ * [[TradeCredits|TradeCredits]]
+ * [[RefineryResources|RefineryResources]]
+ * [[Invalid|Invalid]]

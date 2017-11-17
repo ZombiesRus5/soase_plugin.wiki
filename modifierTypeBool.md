@@ -1,4 +1,4 @@
-[[modifierType|modifierTypeBool]]: [[Condition]]
+[[modifierTypeBool|modifierType]]: [[Condition]]
    * AllowAlliesToUsePhaseGates
    * AllowGalaxyTravel
    * AllowMissionOffers

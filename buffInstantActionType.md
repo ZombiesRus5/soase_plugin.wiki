@@ -217,7 +217,7 @@
      * [[GenericLevel|range]]: [[GenericLevel]]
      * [[GenericLevel|hullPerDebris]]: [[GenericLevel]]
      * [[debrisCleanupSounds| debrisCleanupSounds]]
-       * soundCount: [Iteration]
+       * soundCount: [[Iteration]]
          * sound: [[Sound]]
    * ConvertSquadMembersToMines
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
@@ -426,7 +426,7 @@
      * [[GenericLevel|numExtractors]]: [[GenericLevel]]
    * SpawnShipsAtPlanet
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * spawnShipsLevelCount: [Iteration]
+     * spawnShipsLevelCount: [[Iteration]]
        * [[spawnShips| spawnShips]]
      * spawnShipsArrivalDelayTime: [[Decimal]]
      * [[spawnShipsHyperspaceSpawnType|spawnShipsHyperspaceSpawnType]]: [[Enumeration]]

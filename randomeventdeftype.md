@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionRandomeventdefs|Randomeventdefs]]
+ * [[Randomeventdefs|Randomeventdefs]]
 
  * [[RandomEventDefType| RandomEventDefType]]
    * id: [[Any]]
@@ -24,7 +24,7 @@
      * RandomPlayerAllLocations
      * RandomStar
      * TriggerLocation
-   * excludedSpawnLocationCount: [Iteration]
+   * excludedSpawnLocationCount: [[Iteration]]
      * excludedSpawnLocation: [[Entity]]
    * [[spawnRequirement|spawnRequirement]]: [[Condition]]
    * spawnWeight: [[Decimal]]

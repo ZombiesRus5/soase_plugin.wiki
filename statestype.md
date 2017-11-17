@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionBrushType|BrushType]]
+ * [[BrushType|BrushType]]
 
  * [[StatesType| StatesType]]
    * fileName: [[Texture]]

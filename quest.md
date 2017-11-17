@@ -16,9 +16,9 @@
    * [[Cost|reward]]: [[Cost]]
    * [[Cost|priceDemanded]]: [[Cost]]
    * valueToKill: [[Decimal]]
-   * numReceiverConstraints: [Iteration]
+   * numReceiverConstraints: [[Iteration]]
      * [[QuestTarget|ReceiverConstraint]]: [[QuestTarget]]
-   * numTargetConstraints: [Iteration]
+   * numTargetConstraints: [[Iteration]]
      * [[QuestTarget|TargetConstraint]]: [[QuestTarget]]
    * weight: [[Decimal]]
 

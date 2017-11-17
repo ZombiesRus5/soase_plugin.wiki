@@ -7,6 +7,6 @@
  * [[PlanetModuleWeaponDefense|PlanetModuleWeaponDefense]]
 
 ==Values==
- * [[RebellionCrystal|Crystal]]
- * [[RebellionMetal|Metal]]
- * [[RebellionInvalid|Invalid]]
+ * [[Crystal|Crystal]]
+ * [[Metal|Metal]]
+ * [[Invalid|Invalid]]

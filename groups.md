@@ -1,4 +1,4 @@
  * [[Groups| Groups]]
-   * groups: [Iteration]
+   * groups: [[Iteration]]
      * [[GroupType|group]]: [[GroupType]]
 

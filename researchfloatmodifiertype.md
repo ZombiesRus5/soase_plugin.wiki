@@ -1,6 +1,6 @@
 ==References==
- * [[RebellionResearchSubject|ResearchSubject]]
+ * [[ResearchSubject|ResearchSubject]]
 
  * [[ResearchFloatModifierType| ResearchFloatModifierType]]
-   * [[modifierTypeFloat|modifierType]]: [[Condition]]
+   * [[modifierType|modifierTypeFloat]]: [[Condition]]
 

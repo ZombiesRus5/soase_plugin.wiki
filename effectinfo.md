@@ -1,6 +1,6 @@
 ==References==
- * [[RebellionAbility|Ability]]
- * [[RebellionBuff|Buff]]
+ * [[Ability|Ability]]
+ * [[Buff|Buff]]
 
  * [[effectInfo| effectInfo]]
    * [[AttachInfo|effectAttachInfo]]: [[AttachInfo]]

@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
+ * [[GalaxyScenarioDef|GalaxyScenarioDef]]
 
  * [[OrbitBodyType| OrbitBodyType]]
    * typeName: [[Any]]

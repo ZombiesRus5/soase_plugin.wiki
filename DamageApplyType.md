@@ -2,5 +2,5 @@
  * [[Weapon|Weapon]]
 
 ==Values==
- * [[RebellionOVERTIME|OVERTIME]]
- * [[RebellionBACKLOADED|BACKLOADED]]
+ * [[OVERTIME|OVERTIME]]
+ * [[BACKLOADED|BACKLOADED]]

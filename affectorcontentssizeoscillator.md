@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionParticleSimulation|ParticleSimulation]]
+ * [[ParticleSimulation|ParticleSimulation]]
 
  * [[AffectorContentsSizeOscillator| AffectorContentsSizeOscillator]]
    * Name: [[Any]]
@@ -12,7 +12,7 @@
    * UseOldParticleAffectThreshold: [[Boolean]]
    * OldParticleAffectThreshold: [[Decimal]]
    * AffectAttachedParticles: [[Boolean]]
-   * numAttachedEmitters: [Iteration]
+   * numAttachedEmitters: [[Iteration]]
      * attachedEmitterName: [[Any]]
    * TransitionPeriod: [[Decimal]]
    * BeginSizeX: [[Decimal]]

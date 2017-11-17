@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionParticleSimulation|ParticleSimulation]]
+ * [[ParticleSimulation|ParticleSimulation]]
 
  * [[AffectorContentsFade| AffectorContentsFade]]
    * Name: [[Any]]
@@ -12,7 +12,7 @@
    * UseOldParticleAffectThreshold: [[Boolean]]
    * OldParticleAffectThreshold: [[Decimal]]
    * AffectAttachedParticles: [[Boolean]]
-   * numAttachedEmitters: [Iteration]
+   * numAttachedEmitters: [[Iteration]]
      * attachedEmitterName: [[Any]]
    * DoFadeOut: [[Boolean]]
    * FadeOutTime: [[Decimal]]

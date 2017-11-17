@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionParticleSimulation|ParticleSimulation]]
+ * [[ParticleSimulation|ParticleSimulation]]
 
  * [[AffectorContentsLinearForceInDirection| AffectorContentsLinearForceInDirection]]
    * Name: [[Any]]
@@ -12,7 +12,7 @@
    * UseOldParticleAffectThreshold: [[Boolean]]
    * OldParticleAffectThreshold: [[Decimal]]
    * AffectAttachedParticles: [[Boolean]]
-   * numAttachedEmitters: [Iteration]
+   * numAttachedEmitters: [[Iteration]]
      * attachedEmitterName: [[Any]]
    * MinForce: [[Decimal]]
    * MaxForce: [[Decimal]]

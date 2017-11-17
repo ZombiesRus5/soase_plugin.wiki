@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionBrushType|BrushType]]
+ * [[BrushType|BrushType]]
 
  * [[MarginsType| MarginsType]]
    * left: [[Integer]]

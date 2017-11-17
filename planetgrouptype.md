@@ -1,10 +1,10 @@
 ==References==
- * [[RebellionGalaxy|Galaxy]]
- * [[RebellionRandomStarType|RandomStarType]]
+ * [[Galaxy|Galaxy]]
+ * [[RandomStarType|RandomStarType]]
 
  * [[PlanetGroupType| PlanetGroupType]]
    * minCount: [[Integer]]
    * maxCount: [[Integer]]
-   * planetTypeCount: [Iteration]
+   * planetTypeCount: [[Iteration]]
      * planetType: [[GalaxyDesign]]
 

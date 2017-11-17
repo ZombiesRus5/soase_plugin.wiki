@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionGalaxy|Galaxy]]
+ * [[Galaxy|Galaxy]]
 
  * [[RandomStarType| RandomStarType]]
    * type: [[Any]]
@@ -9,12 +9,12 @@
    * connectionStarRadiusRange: [[Decimal]]
    * connectionChance: [[Decimal]]
    * maxPlayerCount: [[Integer]]
-   * ringCount: [Iteration]
+   * ringCount: [[Iteration]]
      * [[ring| ring]]
        * [[starRadiusRange| starRadiusRange]]
          * minPercentage: [[Decimal]]
          * maxPercentage: [[Decimal]]
        * militiaColonizationPerc: [[Integer]]
-       * planetGroupCount: [Iteration]
+       * planetGroupCount: [[Iteration]]
          * [[PlanetGroupType|planetGroup]]: [[PlanetGroupType]]
 

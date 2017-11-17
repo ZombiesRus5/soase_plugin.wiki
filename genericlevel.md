@@ -1,9 +1,9 @@
 ==References==
- * [[RebellionAbility|Ability]]
- * [[RebellionBuff|Buff]]
- * [[RebellionCapitalShip|CapitalShip]]
- * [[RebellionFrigate|Frigate]]
- * [[RebellionTitan|Titan]]
+ * [[Ability|Ability]]
+ * [[Buff|Buff]]
+ * [[CapitalShip|CapitalShip]]
+ * [[Frigate|Frigate]]
+ * [[Titan|Titan]]
 
  * [[GenericLevel| GenericLevel]]
    * Level:0: [[Decimal]]

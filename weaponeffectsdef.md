@@ -1,10 +1,10 @@
 ==References==
- * [[RebellionAbility|Ability]]
- * [[RebellionBuff|Buff]]
- * [[RebellionCapitalShip|CapitalShip]]
- * [[RebellionFrigate|Frigate]]
- * [[RebellionTitan|Titan]]
- * [[RebellionWeapon|Weapon]]
+ * [[Ability|Ability]]
+ * [[Buff|Buff]]
+ * [[CapitalShip|CapitalShip]]
+ * [[Frigate|Frigate]]
+ * [[Titan|Titan]]
+ * [[Weapon|Weapon]]
 
  * [[weaponEffectsDef| weaponEffectsDef]]
    * [[weaponType|weaponType]]: [[Condition]]

@@ -2,5 +2,5 @@
  * [[ResourceAsteroid|ResourceAsteroid]]
 
 ==Values==
- * [[RebellionCrystal|Crystal]]
- * [[RebellionMetal|Metal]]
+ * [[Crystal|Crystal]]
+ * [[Metal|Metal]]

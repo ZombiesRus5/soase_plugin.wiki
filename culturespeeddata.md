@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionGameplayConstants|GameplayConstants]]
+ * [[GameplayConstants|GameplayConstants]]
 
  * [[CultureSpeedData| CultureSpeedData]]
    * cultureConnectionReferenceLength: [[Decimal]]

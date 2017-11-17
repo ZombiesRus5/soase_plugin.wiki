@@ -1,7 +1,7 @@
 ==References==
- * [[RebellionAbility|Ability]]
- * [[RebellionBuff|Buff]]
- * [[RebellioneffectInfo|effectInfo]]
+ * [[Ability|Ability]]
+ * [[Buff|Buff]]
+ * [[effectInfo|effectInfo]]
 
  * [[AttachInfo| AttachInfo]]
    * [[attachType|attachType]]: [[Condition]]

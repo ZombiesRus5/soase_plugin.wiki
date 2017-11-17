@@ -5,7 +5,7 @@
    * buffToApplyOnImpact: [[Entity]]
    * planetImpactEffectName: [[Particle]]
    * [[planetImpactSounds| planetImpactSounds]]
-     * soundCount: [Iteration]
+     * soundCount: [[Iteration]]
        * sound: [[Sound]]
    * planetImpactCameraShakeMaxSize: [[Decimal]]
    * planetImpactCameraShakeStrength: [[Decimal]]

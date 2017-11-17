@@ -2,5 +2,5 @@
  * [[targetFilter|targetFilter]]
 
 ==Values==
- * [[RebellionNormal|Normal]]
- * [[RebellionPhase|Phase]]
+ * [[Normal|Normal]]
+ * [[Phase|Phase]]

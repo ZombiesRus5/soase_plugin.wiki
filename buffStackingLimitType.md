@@ -2,5 +2,5 @@
  * [[Buff|Buff]]
 
 ==Values==
- * [[RebellionPerPlayer|PerPlayer]]
- * [[RebellionForAllPlayers|ForAllPlayers]]
+ * [[PerPlayer|PerPlayer]]
+ * [[ForAllPlayers|ForAllPlayers]]

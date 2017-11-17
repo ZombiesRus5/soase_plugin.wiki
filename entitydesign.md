@@ -1,6 +1,6 @@
 ==References==
- * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
- * [[RebellionPlanetItemTypeCount|PlanetItemTypeCount]]
+ * [[GalaxyScenarioDef|GalaxyScenarioDef]]
+ * [[PlanetItemTypeCount|PlanetItemTypeCount]]
 
  * [[EntityDesign| EntityDesign]]
    * designName: [[Any]]

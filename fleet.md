@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionPlayer|Player]]
+ * [[Player|Player]]
 
  * [[Fleet| Fleet]]
    * [[defaultCohesionRange|defaultCohesionRange]]: [[Enumeration]]

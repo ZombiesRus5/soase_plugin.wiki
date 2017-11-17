@@ -2,6 +2,6 @@
  * [[Buff|Buff]]
 
 ==Values==
- * [[RebellionExclusivePerPlayer|ExclusivePerPlayer]]
- * [[RebellionExclusiveForAllPlayers|ExclusiveForAllPlayers]]
- * [[RebellionNotExclusive|NotExclusive]]
+ * [[ExclusivePerPlayer|ExclusivePerPlayer]]
+ * [[ExclusiveForAllPlayers|ExclusiveForAllPlayers]]
+ * [[NotExclusive|NotExclusive]]

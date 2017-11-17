@@ -2,9 +2,9 @@
  * [[targetFilter|targetFilter]]
 
 ==Values==
- * [[RebellionAllied|Allied]]
- * [[RebellionAlliedOrEnemy|AlliedOrEnemy]]
- * [[RebellionEnemy|Enemy]]
- * [[RebellionFriendly|Friendly]]
- * [[RebellionNoOwner|NoOwner]]
- * [[RebellionPlayer|Player]]
+ * [[Allied|Allied]]
+ * [[AlliedOrEnemy|AlliedOrEnemy]]
+ * [[Enemy|Enemy]]
+ * [[Friendly|Friendly]]
+ * [[NoOwner|NoOwner]]
+ * [[Player|Player]]

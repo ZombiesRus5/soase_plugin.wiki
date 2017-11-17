@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionPlayer|Player]]
+ * [[Player|Player]]
 
  * [[ResearchBlock| ResearchBlock]]
    * area: [[Position]]

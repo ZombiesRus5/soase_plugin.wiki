@@ -2,5 +2,5 @@
  * [[Weapon|Weapon]]
 
 ==Values==
- * [[RebellionPHYSICAL|PHYSICAL]]
- * [[RebellionENERGY|ENERGY]]
+ * [[PHYSICAL|PHYSICAL]]
+ * [[ENERGY|ENERGY]]

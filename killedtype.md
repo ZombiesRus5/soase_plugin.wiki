@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionGameplayConstants|GameplayConstants]]
+ * [[GameplayConstants|GameplayConstants]]
 
  * [[KilledType| KilledType]]
    * AllyKilled: [[Decimal]]

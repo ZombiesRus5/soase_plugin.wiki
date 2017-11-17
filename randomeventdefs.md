@@ -5,6 +5,6 @@
    * failedRespawnTimeMax: [[Decimal]]
    * lowAllegianceCheckPeriod: [[Decimal]]
    * lowAllegianceThreshold: [[Decimal]]
-   * randomEventDefCount: [Iteration]
+   * randomEventDefCount: [[Iteration]]
      * [[RandomEventDefType|randomEventDef]]: [[RandomEventDefType]]
 

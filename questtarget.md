@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionQuest|Quest]]
+ * [[Quest|Quest]]
 
  * [[QuestTarget| QuestTarget]]
    * [[type|type]]: [[Enumeration]]

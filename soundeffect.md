@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionSounddata|Sounddata]]
+ * [[Sounddata|Sounddata]]
 
  * [[SoundEffect| SoundEffect]]
    * name: [[Any]]

@@ -1,6 +1,6 @@
 ==References==
- * [[RebellionGroups|Groups]]
- * [[RebellionTemplateType|TemplateType]]
+ * [[Groups|Groups]]
+ * [[TemplateType|TemplateType]]
 
  * [[GroupType| GroupType]]
    * [[condition| condition]]
@@ -16,6 +16,6 @@
      * param: [[Any]]
    * owner: [[Any]]
    * colonizeChance: [[Integer]]
-   * items: [Iteration]
+   * items: [[Iteration]]
      * item: [[GalaxyDesign]]
 

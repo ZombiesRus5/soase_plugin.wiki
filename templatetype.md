@@ -1,12 +1,12 @@
 ==References==
- * [[RebellionGalaxy|Galaxy]]
- * [[RebellionGalaxyPlanetType|GalaxyPlanetType]]
- * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
+ * [[Galaxy|Galaxy]]
+ * [[GalaxyPlanetType|GalaxyPlanetType]]
+ * [[GalaxyScenarioDef|GalaxyScenarioDef]]
 
  * [[TemplateType| TemplateType]]
    * templateName: [[Any]]
-   * subTemplates: [Iteration]
+   * subTemplates: [[Iteration]]
      * template: [[GalaxyTemplate]]
-   * groups: [Iteration]
+   * groups: [[Iteration]]
      * [[GroupType|group]]: [[GroupType]]
 

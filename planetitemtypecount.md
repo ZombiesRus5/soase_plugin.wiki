@@ -1,4 +1,4 @@
  * [[PlanetItemTypeCount| PlanetItemTypeCount]]
-   * planetItemTypeCount: [Iteration]
+   * planetItemTypeCount: [[Iteration]]
      * [[EntityDesign|planetItemType]]: [[EntityDesign]]
 

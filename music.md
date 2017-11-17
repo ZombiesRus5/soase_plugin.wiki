@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionSounddata|Sounddata]]
+ * [[Sounddata|Sounddata]]
 
  * [[Music| Music]]
    * name: [[Any]]

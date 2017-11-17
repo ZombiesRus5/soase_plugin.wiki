@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionPlanet|Planet]]
+ * [[Planet|Planet]]
 
  * [[AsteroidSetup| AsteroidSetup]]
    * minCount: [[Integer]]

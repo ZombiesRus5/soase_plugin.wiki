@@ -13,6 +13,6 @@
    * OnHyperspaceExit
    * OnOwnerDeath
    * OnWeaponFired
-     * numWeaponClasses: [Iteration]
-       * [[WeaponClassType|weaponClassForWeaponPassive]]: [[Enumeration]]
+     * numWeaponClasses: [[Iteration]]
+       * [[weaponClassForWeaponPassive|WeaponClassType]]: [[Enumeration]]
      * [[GenericLevel|passiveWeaponEffectChance]]: [[GenericLevel]]

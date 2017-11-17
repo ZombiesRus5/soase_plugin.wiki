@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionGameplayConstants|GameplayConstants]]
+ * [[GameplayConstants|GameplayConstants]]
 
  * [[ExperienceLevelData| ExperienceLevelData]]
    * ExperienceNeededForNextLevel: [[Decimal]]

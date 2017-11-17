@@ -2,6 +2,6 @@
  * [[Buff|Buff]]
 
 ==Values==
- * [[RebellionInvalid|Invalid]]
- * [[RebellionPrioritizeNewBuffs|PrioritizeNewBuffs]]
- * [[RebellionPrioritizeOldBuffs|PrioritizeOldBuffs]]
+ * [[Invalid|Invalid]]
+ * [[PrioritizeNewBuffs|PrioritizeNewBuffs]]
+ * [[PrioritizeOldBuffs|PrioritizeOldBuffs]]

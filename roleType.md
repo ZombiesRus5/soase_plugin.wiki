@@ -2,5 +2,5 @@
  * [[CapitalShip|CapitalShip]]
 
 ==Values==
- * [[RebellionCOLONY|COLONY]]
- * [[RebellionInvalid|Invalid]]
+ * [[COLONY|COLONY]]
+ * [[Invalid|Invalid]]

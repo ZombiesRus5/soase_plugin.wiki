@@ -1,5 +1,5 @@
  * [[TitanUpgrade| TitanUpgrade]]
-   * stageCount: [Iteration]
+   * stageCount: [[Iteration]]
      * [[stage| stage]]
        * nameStringID: [[StringInfo]]
        * descStringID: [[StringInfo]]
@@ -8,7 +8,7 @@
        * hudIcon: [[Brush]]
        * smallHudIcon: [[Brush]]
        * infoCardIcon: [[Brush]]
-       * upgradePropertyCount: [Iteration]
+       * upgradePropertyCount: [[Iteration]]
          * [[upgradeProperty| upgradeProperty]]
            * [[propertyType|propertyType]]: [[Enumeration]]
              * AbilityALevel
@@ -26,7 +26,7 @@
              * ShieldPointRestoreRate
              * WeaponDamage
            * value: [[Decimal]]
-       * upgradeBoolPropertyCount: [Iteration]
+       * upgradeBoolPropertyCount: [[Iteration]]
          * [[upgradeBoolProperty|upgradeBoolProperty]]: [[Enumeration]]
            * CanPreventEnemyColonize
            * CanPreventPlanetLossByBombing

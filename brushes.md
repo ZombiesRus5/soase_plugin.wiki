@@ -1,5 +1,5 @@
  * [[Brushes| Brushes]]
    * onlyLoadOnDemand: [[Boolean]]
-   * brushCount: [Iteration]
+   * brushCount: [[Iteration]]
      * [[BrushType|brush]]: [[BrushType]]
 

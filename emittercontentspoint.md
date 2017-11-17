@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionParticleSimulation|ParticleSimulation]]
+ * [[ParticleSimulation|ParticleSimulation]]
 
  * [[EmitterContentsPoint| EmitterContentsPoint]]
    * Name: [[Any]]
@@ -34,7 +34,7 @@
    * ParticleFacing: [[Integer]]
    * PipelineEffectID: [[Any]]
    * AreParticlesAttached: [[Boolean]]
-   * numTextures: [Iteration]
+   * numTextures: [[Iteration]]
      * textureName: [[Texture]]
    * textureAnimationName: [[Any]]
    * textureAnimationSpawnType: [[Any]]

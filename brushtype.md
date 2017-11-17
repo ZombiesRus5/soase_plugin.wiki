@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionBrushes|Brushes]]
+ * [[Brushes|Brushes]]
 
  * [[BrushType| BrushType]]
    * name: [[Any]]

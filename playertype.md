@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionGalaxyScenarioDef|GalaxyScenarioDef]]
+ * [[GalaxyScenarioDef|GalaxyScenarioDef]]
 
  * [[PlayerType| PlayerType]]
    * designName: [[Any]]

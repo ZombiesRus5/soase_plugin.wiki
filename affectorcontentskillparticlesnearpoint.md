@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionParticleSimulation|ParticleSimulation]]
+ * [[ParticleSimulation|ParticleSimulation]]
 
  * [[AffectorContentsKillParticlesNearPoint| AffectorContentsKillParticlesNearPoint]]
    * Name: [[Any]]
@@ -12,7 +12,7 @@
    * UseOldParticleAffectThreshold: [[Boolean]]
    * OldParticleAffectThreshold: [[Decimal]]
    * AffectAttachedParticles: [[Boolean]]
-   * numAttachedEmitters: [Iteration]
+   * numAttachedEmitters: [[Iteration]]
      * attachedEmitterName: [[Any]]
    * Point: [[Orientation]]
    * Distance: [[Decimal]]

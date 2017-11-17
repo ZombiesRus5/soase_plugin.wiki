@@ -20,7 +20,7 @@
    * quickStartHomePlanetUpgradeLevel:Home: [[Integer]]
    * quickStartHomePlanetUpgradeLevel:ArtifactLevel: [[Integer]]
    * quickStartHomePlanetUpgradeLevel:Infrastructure: [[Integer]]
-   * recommendedGameTypeCount: [Iteration]
+   * recommendedGameTypeCount: [[Iteration]]
      * [[recommendedGameType|recommendedGameType]]: [[Enumeration]]
        * FFA
        * FiveTeamsOfTwo
@@ -36,6 +36,6 @@
    * metersPerGalaxyUnit: [[Decimal]]
    * pixelsPerGalaxyUnit: [[Decimal]]
    * [[useRandomGenerator|useRandomGenerator]]: [[Condition]]
-   * templates: [Iteration]
+   * templates: [[Iteration]]
      * [[TemplateType|template]]: [[TemplateType]]
 

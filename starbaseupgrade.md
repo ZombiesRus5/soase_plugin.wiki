@@ -1,5 +1,5 @@
  * [[StarBaseUpgrade| StarBaseUpgrade]]
-   * stageCount: [Iteration]
+   * stageCount: [[Iteration]]
      * [[stage| stage]]
        * [[Cost|price]]: [[Cost]]
        * upgradeTime: [[Decimal]]
@@ -9,7 +9,7 @@
        * hudIcon: [[Brush]]
        * smallHudIcon: [[Brush]]
        * infoCardIcon: [[Brush]]
-       * upgradePropertyCount: [Iteration]
+       * upgradePropertyCount: [[Iteration]]
          * [[upgradeProperty| upgradeProperty]]
            * [[propertyType|propertyType]]: [[Enumeration]]
              * AbilityALevel
@@ -36,7 +36,7 @@
              * WeaponDamage
              * WeaponUpgradeLevel
            * value: [[Decimal]]
-       * upgradeBoolPropertyCount: [Iteration]
+       * upgradeBoolPropertyCount: [[Iteration]]
          * [[upgradeBoolProperty|upgradeBoolProperty]]: [[Enumeration]]
            * CanPreventEnemyColonize
            * CanPreventPlanetLossByBombing

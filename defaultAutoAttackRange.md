@@ -10,5 +10,5 @@
  * [[Titan|Titan]]
 
 ==Values==
- * [[RebellionNone|None]]
- * [[RebellionGravityWell|GravityWell]]
+ * [[None|None]]
+ * [[GravityWell|GravityWell]]

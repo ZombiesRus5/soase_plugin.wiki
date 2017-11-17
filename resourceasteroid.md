@@ -5,7 +5,7 @@
    * infoCardIcon: [[Brush]]
    * mainViewIcon: [[Brush]]
    * picture: [[Brush]]
-   * meshNameCount: [Iteration]
+   * meshNameCount: [[Iteration]]
      * meshName: [[Mesh]]
    * nameStringID: [[StringInfo]]
    * descStringID: [[StringInfo]]

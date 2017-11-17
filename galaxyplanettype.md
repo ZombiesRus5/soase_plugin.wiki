@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionGalaxyStarType|GalaxyStarType]]
+ * [[GalaxyStarType|GalaxyStarType]]
 
  * [[GalaxyPlanetType| GalaxyPlanetType]]
    * designName: [[Any]]
@@ -24,7 +24,7 @@
    * spawnProbability: [[Decimal]]
    * useDefaultTemplate: [[Boolean]]
    * entityCount: [[Integer]]
-   * asteroidCount: [Iteration]
+   * asteroidCount: [[Iteration]]
      * [[asteroid| asteroid]]
        * maxRefineryCount: [[Integer]]
        * extractionRate: [[Decimal]]

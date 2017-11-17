@@ -8,6 +8,6 @@
  * [[StarBase|StarBase]]
 
 ==Values==
- * [[RebellionNone|None]]
- * [[RebellionAwayFromOrbitBody|AwayFromOrbitBody]]
- * [[RebellionTowardsOrbitBody|TowardsOrbitBody]]
+ * [[None|None]]
+ * [[AwayFromOrbitBody|AwayFromOrbitBody]]
+ * [[TowardsOrbitBody|TowardsOrbitBody]]

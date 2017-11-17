@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionStr|Str]]
+ * [[Str|Str]]
 
  * [[StringInfo| StringInfo]]
    * ID: [[Any]]

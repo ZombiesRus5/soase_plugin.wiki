@@ -7,5 +7,5 @@
  * [[PlanetModuleWeaponDefense|PlanetModuleWeaponDefense]]
 
 ==Values==
- * [[RebellionCivilian|Civilian]]
- * [[RebellionTactical|Tactical]]
+ * [[Civilian|Civilian]]
+ * [[Tactical|Tactical]]

@@ -3,5 +3,5 @@
  * [[Buff|Buff]]
 
 ==Values==
- * [[RebellionFleetBeacon|FleetBeacon]]
- * [[RebellionPirateRaid|PirateRaid]]
+ * [[FleetBeacon|FleetBeacon]]
+ * [[PirateRaid|PirateRaid]]

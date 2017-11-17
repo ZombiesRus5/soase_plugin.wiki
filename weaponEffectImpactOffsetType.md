@@ -3,6 +3,6 @@
  * [[Buff|Buff]]
 
 ==Values==
- * [[RebellionRandomMesh|RandomMesh]]
- * [[RebellionCenter|Center]]
- * [[RebellionCenterOffsetBySpatialRadius|CenterOffsetBySpatialRadius]]
+ * [[RandomMesh|RandomMesh]]
+ * [[Center|Center]]
+ * [[CenterOffsetBySpatialRadius|CenterOffsetBySpatialRadius]]

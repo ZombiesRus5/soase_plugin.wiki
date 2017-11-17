@@ -1,5 +1,5 @@
 ==References==
- * [[RebellionGalaxy|Galaxy]]
+ * [[Galaxy|Galaxy]]
 
  * [[GalaxyStarType| GalaxyStarType]]
    * designName: [[Any]]
@@ -9,9 +9,9 @@
    * radius: [[Decimal]]
    * [[moveAreaRadius|moveAreaRadius]]: [[Decimal]]
    * [[hyperspaceExitRadius|hyperspaceExitRadius]]: [[Decimal]]
-   * planetCount: [Iteration]
+   * planetCount: [[Iteration]]
      * [[GalaxyPlanetType|planet]]: [[GalaxyPlanetType]]
-   * connectionCount: [Iteration]
+   * connectionCount: [[Iteration]]
      * [[connection| connection]]
        * planetIndexA: [[Integer]]
        * planetIndexB: [[Integer]]

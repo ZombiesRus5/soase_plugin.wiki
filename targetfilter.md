@@ -1,14 +1,14 @@
 ==References==
- * [[RebellionAbility|Ability]]
- * [[RebellionBuff|Buff]]
+ * [[Ability|Ability]]
+ * [[Buff|Buff]]
 
  * [[targetFilter| targetFilter]]
-   * numOwnerships: [Iteration]
+   * numOwnerships: [[Iteration]]
      * [[ownership|ownership]]: [[Enumeration]]
-   * numObjects: [Iteration]
+   * numObjects: [[Iteration]]
      * [[object|object]]: [[Enumeration]]
-   * numSpaces: [Iteration]
+   * numSpaces: [[Iteration]]
      * [[space|space]]: [[Enumeration]]
-   * numConstraints: [Iteration]
+   * numConstraints: [[Iteration]]
      * [[constraint|constraint]]: [[Enumeration]]
 

@@ -1,8 +1,8 @@
 ==References==
- * [[RebellionMeshNameInfo|MeshNameInfo]]
+ * [[MeshNameInfo|MeshNameInfo]]
 
  * [[levelRequirements| levelRequirements]]
-   * levelRequirementCount: [Iteration]
+   * levelRequirementCount: [[Iteration]]
      * [[levelRequirement| levelRequirement]]
        * [[upgradePropertyType|upgradePropertyType]]: [[Enumeration]]
          * CultureMeshLevel

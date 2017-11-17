@@ -3,6 +3,6 @@
  * [[Buff|Buff]]
 
 ==Values==
- * [[RebellionCredits|Credits]]
- * [[RebellionMetal|Metal]]
- * [[RebellionCrystal|Crystal]]
+ * [[Credits|Credits]]
+ * [[Metal|Metal]]
+ * [[Crystal|Crystal]]

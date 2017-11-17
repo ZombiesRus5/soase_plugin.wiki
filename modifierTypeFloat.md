@@ -1,4 +1,4 @@
-[[modifierType|modifierTypeFloat]]: [[Condition]]
+[[modifierTypeFloat|modifierType]]: [[Condition]]
    * AllegianceFromCultureMaxPerc
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
@@ -386,35 +386,35 @@
    * WeaponDamageAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[linkedWeaponClass|WeaponClassType]]: [[Enumeration]]
    * WeaponDamageAdjustmentForEachAlliedPlayerInGravityWell
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[linkedWeaponClass|WeaponClassType]]: [[Enumeration]]
    * WeaponDamageAdjustmentWhenInFriendlyGravityWell
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[linkedWeaponClass|WeaponClassType]]: [[Enumeration]]
    * WeaponDamageAdjustmentWhenInGravityWellBeingBombed
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[linkedWeaponClass|WeaponClassType]]: [[Enumeration]]
    * WeaponIgnoresShieldsAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[linkedWeaponClass|WeaponClassType]]: [[Enumeration]]
    * WeaponRangeAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[linkedWeaponClass|WeaponClassType]]: [[Enumeration]]
    * WeaponRateOfFireAdjustment
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[linkedWeaponClass|WeaponClassType]]: [[Enumeration]]
    * WeaponRateOfFireAdjustmentWhenInGravityWellBeingBombed
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
-     * [[WeaponClassType|linkedWeaponClass]]: [[Enumeration]]
+     * [[linkedWeaponClass|WeaponClassType]]: [[Enumeration]]
    * WeaponTargetsPerBankAdjustmentCapitalShipsOrStarbases
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]

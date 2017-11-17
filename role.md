@@ -2,6 +2,6 @@
  * [[Squad|Squad]]
 
 ==Values==
- * [[RebellionBomber|Bomber]]
- * [[RebellionCombat|Combat]]
- * [[RebellionMineLayer|MineLayer]]
+ * [[Bomber|Bomber]]
+ * [[Combat|Combat]]
+ * [[MineLayer|MineLayer]]
