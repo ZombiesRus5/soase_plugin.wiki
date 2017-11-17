@@ -1,7 +1,7 @@
  * [[StarBaseUpgrade| StarBaseUpgrade]]
    * stageCount: [[Iteration]]
      * [[stage| stage]]
-       * [[Cost|price]]: [[Cost]]
+       * [[price|Cost]]: [[Cost]]
        * upgradeTime: [[Decimal]]
        * nameStringID: [[StringInfo]]
        * descStringID: [[StringInfo]]

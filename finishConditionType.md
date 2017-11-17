@@ -5,12 +5,12 @@
    * AntiMatterDepleted
    * AnyOnConditionInstantActionDone
    * DamageTaken
-     * [[GenericLevel|damageNeeded]]: [[GenericLevel]]
+     * [[damageNeeded|GenericLevel]]: [[GenericLevel]]
      * [[typeOfDamageNeeded|typeOfDamageNeeded]]: [[Enumeration]]
    * EnterHyperspace
    * ExitHyperspace
    * FightersKilled
-     * [[GenericLevel|fightersKilled]]: [[GenericLevel]]
+     * [[fightersKilled|GenericLevel]]: [[GenericLevel]]
    * FirstSpawnerNoLongerHasBuff
      * buffTypeToQuery: [[Entity]]
    * Invalid
@@ -20,7 +20,7 @@
    * OutOfRange
    * OwnerChanged
    * OwnerHullAbovePerc
-     * [[GenericLevel|hullPercent]]: [[GenericLevel]]
+     * [[hullPercent|GenericLevel]]: [[GenericLevel]]
    * OwnerIsFriendlyToFirstSpawner
    * OwnerNoLongerHasBuff
      * buffTypeToQuery: [[Entity]]
@@ -34,4 +34,4 @@
    * TargetOwnerIsHostile
    * TargetOwnerIsNeutral
    * TimeElapsed
-     * [[GenericLevel|time]]: [[GenericLevel]]
+     * [[time|GenericLevel]]: [[GenericLevel]]

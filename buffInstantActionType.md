@@ -1,11 +1,11 @@
 [[buffInstantActionType|buffInstantActionType]]: [[Condition]]
    * AddPopulationToPlanet
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|populationAdded]]: [[GenericLevel]]
+     * [[populationAdded|GenericLevel]]: [[GenericLevel]]
    * ApplyArbitraryTargettedBuffToSelf
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * ApplyBuffToFirstSpawnerNoFilterNoRange
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
@@ -46,7 +46,7 @@
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * ApplyBuffToTargetNoFilterNoRange
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
@@ -64,16 +64,16 @@
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * entryVehicleType: [[Entity]]
-     * [[GenericLevel|numEntryVehicles]]: [[GenericLevel]]
+     * [[numEntryVehicles|GenericLevel]]: [[GenericLevel]]
      * travelTime: [[Decimal]]
-     * [[effectInfo|entryVehicleLaunchInfo]]: [[effectInfo]]
+     * [[entryVehicleLaunchInfo|effectInfo]]: [[effectInfo]]
    * ApplyBuffToTargetWithTravel
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * travelSpeed: [[Decimal]]
      * [[hasWeaponEffects|hasWeaponEffects]]: [[Condition]]
    * ApplyBuffToTargetWithTravelNoFilterNoRange
@@ -85,20 +85,20 @@
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * ApplyBuffToTargetsAtOrbitBody
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * ApplyBuffToTargetsInColumn
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|columnRadius]]: [[GenericLevel]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[columnRadius|GenericLevel]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * ApplyBuffToTargetsInDirectionalCone
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
@@ -109,23 +109,23 @@
        * BACK
        * LEFT
        * RIGHT
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|coneAngle]]: [[GenericLevel]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[coneAngle|GenericLevel]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * ApplyBuffToTargetsInRadius
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * ApplyBuffToTargetsInRadiusOfTargetWithTravel
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
      * travelSpeed: [[Decimal]]
      * effectStaggerDelay: [[Decimal]]
      * [[hasWeaponEffects|hasWeaponEffects]]: [[Condition]]
@@ -133,16 +133,16 @@
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
      * chainDelay: [[Decimal]]
      * [[hasWeaponEffects|hasWeaponEffects]]: [[Condition]]
    * ApplyBuffToTargetsInRadiusWithTravel
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
      * travelSpeed: [[Decimal]]
      * effectStaggerDelay: [[Decimal]]
@@ -167,12 +167,12 @@
      * [[effectInfo| effectInfo]]
    * ApplyRelationshipModifierToOwnerOfPlanetInCurrentGravityWell
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|relationshipIncrease]]: [[GenericLevel]]
+     * [[relationshipIncrease|GenericLevel]]: [[GenericLevel]]
    * ApplyTargettedBuffToSelf
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffType: [[Entity]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * ApplyTargettedBuffToSelfNoFilterNoRange
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
@@ -185,7 +185,7 @@
      * [[effectInfo| effectInfo]]
    * AttractDebris
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * travelSpeed: [[Decimal]]
    * ChangePlayerIndexToFirstSpawner
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
@@ -199,69 +199,69 @@
    * ColonizePlanet
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * delayUntilColonization: [[Decimal]]
      * entryVehicleType: [[Entity]]
-     * [[GenericLevel|numEntryVehicles]]: [[GenericLevel]]
+     * [[numEntryVehicles|GenericLevel]]: [[GenericLevel]]
      * travelTime: [[Decimal]]
-     * [[effectInfo|entryVehicleLaunchInfo]]: [[effectInfo]]
+     * [[entryVehicleLaunchInfo|effectInfo]]: [[effectInfo]]
      * afterColonizeBuffType: [[Entity]]
    * ConvertDamageToAntiMatter
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|antiMatterFromDamagePerc]]: [[GenericLevel]]
+     * [[antiMatterFromDamagePerc|GenericLevel]]: [[GenericLevel]]
    * ConvertFrigateToResources
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|percentageOfCost]]: [[GenericLevel]]
+     * [[percentageOfCost|GenericLevel]]: [[GenericLevel]]
    * ConvertNearbyDebrisToHull
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|hullPerDebris]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[hullPerDebris|GenericLevel]]: [[GenericLevel]]
      * [[debrisCleanupSounds| debrisCleanupSounds]]
        * soundCount: [[Iteration]]
          * sound: [[Sound]]
    * ConvertSquadMembersToMines
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * spaceMineType: [[Entity]]
-     * [[GenericLevel|expiryTime]]: [[GenericLevel]]
+     * [[expiryTime|GenericLevel]]: [[GenericLevel]]
    * CreateCannonShell
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * cannonShellType: [[Entity]]
      * [[effectInfo| effectInfo]]
    * CreateClonedFrigate
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|numFrigates]]: [[GenericLevel]]
+     * [[numFrigates|GenericLevel]]: [[GenericLevel]]
      * impulse: [[Decimal]]
-     * [[GenericLevel|expiryTime]]: [[GenericLevel]]
+     * [[expiryTime|GenericLevel]]: [[GenericLevel]]
      * spawnFrigateSoundID: [[Sound]]
    * CreateFrigate
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * frigateType: [[Entity]]
-     * [[GenericLevel|numFrigates]]: [[GenericLevel]]
+     * [[numFrigates|GenericLevel]]: [[GenericLevel]]
      * matchOwnerDamageState: [[Boolean]]
      * impulse: [[Decimal]]
-     * [[GenericLevel|expiryTime]]: [[GenericLevel]]
+     * [[expiryTime|GenericLevel]]: [[GenericLevel]]
      * spawnFrigateSoundID: [[Sound]]
      * postSpawnBuff: [[Entity]]
    * CreateFrigateAtArbitraryTarget
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * frigateType: [[Entity]]
-     * [[GenericLevel|numFrigates]]: [[GenericLevel]]
-     * [[GenericLevel|expiryTime]]: [[GenericLevel]]
+     * [[numFrigates|GenericLevel]]: [[GenericLevel]]
+     * [[expiryTime|GenericLevel]]: [[GenericLevel]]
      * spawnFrigateSoundID: [[Sound]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
    * CreateFrigateAtTarget
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * frigateType: [[Entity]]
-     * [[GenericLevel|numFrigates]]: [[GenericLevel]]
+     * [[numFrigates|GenericLevel]]: [[GenericLevel]]
      * impulse: [[Decimal]]
-     * [[GenericLevel|expiryTime]]: [[GenericLevel]]
+     * [[expiryTime|GenericLevel]]: [[GenericLevel]]
      * spawnFrigateSoundID: [[Sound]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
    * CreateIllusionFighters
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|numFighters]]: [[GenericLevel]]
-     * [[GenericLevel|expiryTime]]: [[GenericLevel]]
+     * [[numFighters|GenericLevel]]: [[GenericLevel]]
+     * [[expiryTime|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * CreatePlanetModule
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
@@ -270,55 +270,55 @@
    * CreateSpaceMine
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * spaceMineType: [[Entity]]
-     * [[GenericLevel|numMines]]: [[GenericLevel]]
+     * [[numMines|GenericLevel]]: [[GenericLevel]]
      * impulse: [[Decimal]]
      * angleVariance: [[Decimal]]
-     * [[GenericLevel|expiryTime]]: [[GenericLevel]]
+     * [[expiryTime|GenericLevel]]: [[GenericLevel]]
      * spawnMineSoundID: [[Sound]]
    * CreateSquad
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * squadType: [[Entity]]
-     * [[GenericLevel|numSquads]]: [[GenericLevel]]
-     * [[GenericLevel|expiryTime]]: [[GenericLevel]]
+     * [[numSquads|GenericLevel]]: [[GenericLevel]]
+     * [[expiryTime|GenericLevel]]: [[GenericLevel]]
      * spawnSquadSoundID: [[Sound]]
    * CreateStarBase
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * starBaseType: [[Entity]]
-     * [[GenericLevel|placementRadius]]: [[GenericLevel]]
+     * [[placementRadius|GenericLevel]]: [[GenericLevel]]
    * DoAllegianceChangeToPlanet
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|allegianceChange]]: [[GenericLevel]]
+     * [[allegianceChange|GenericLevel]]: [[GenericLevel]]
    * DoDamage
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|damage]]: [[GenericLevel]]
+     * [[damage|GenericLevel]]: [[GenericLevel]]
      * [[damageAffectType|damageAffectType]]: [[Enumeration]]
      * [[damageType|damageType]]: [[Enumeration]]
      * isDamageShared: [[Boolean]]
    * DoDamagePerEntityInRadius
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|damagePerEntity]]: [[GenericLevel]]
+     * [[damagePerEntity|GenericLevel]]: [[GenericLevel]]
      * [[damageAffectType|damageAffectType]]: [[Enumeration]]
      * [[damageType|damageType]]: [[Enumeration]]
      * isDamageShared: [[Boolean]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
    * DoDamagePerLastSpawnerPopulation
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|damagePerPopulationPoint]]: [[GenericLevel]]
+     * [[damagePerPopulationPoint|GenericLevel]]: [[GenericLevel]]
      * [[damageAffectType|damageAffectType]]: [[Enumeration]]
      * [[damageType|damageType]]: [[Enumeration]]
      * isDamageShared: [[Boolean]]
    * DoDamagePercOfCurrentHull
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|hullDamagePerc]]: [[GenericLevel]]
+     * [[hullDamagePerc|GenericLevel]]: [[GenericLevel]]
      * [[damageAffectType|damageAffectType]]: [[Enumeration]]
      * [[damageType|damageType]]: [[Enumeration]]
      * isDamageShared: [[Boolean]]
    * DoDamageToPlanet
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|damage]]: [[GenericLevel]]
-     * [[GenericLevel|populationKilled]]: [[GenericLevel]]
+     * [[damage|GenericLevel]]: [[GenericLevel]]
+     * [[populationKilled|GenericLevel]]: [[GenericLevel]]
    * DoInterrupt
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
    * DoInterruptUltimate
@@ -335,7 +335,7 @@
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
    * GiveCreditsToPlayer
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|credits]]: [[GenericLevel]]
+     * [[credits|GenericLevel]]: [[GenericLevel]]
      * [[effectInfo| effectInfo]]
    * GiveExperience
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
@@ -343,7 +343,7 @@
    * IncreaseOwnerAbilityLevel
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * abilityIndex: [[Decimal]]
-     * [[GenericLevel|abilityLevel]]: [[GenericLevel]]
+     * [[abilityLevel|GenericLevel]]: [[GenericLevel]]
    * InitializeMovementTowardLastSpawner
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * minLinearSpeed: [[Decimal]]
@@ -364,7 +364,7 @@
    * PlayDetachedEffectsInRadius
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * [[effectInfo| effectInfo]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * numEffects: [[Integer]]
      * delayBetweenEffects: [[Decimal]]
    * PlayPersistantAttachedEffect
@@ -376,16 +376,16 @@
    * PropagateWeaponDamageReceivedToTargetsInRadius
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|maxTargetCount]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[maxTargetCount|GenericLevel]]: [[GenericLevel]]
    * RecordDamage
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
    * RemoveAntiMatter
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|antiMatter]]: [[GenericLevel]]
+     * [[antiMatter|GenericLevel]]: [[GenericLevel]]
    * RemoveAntiMatterPerc
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|antiMatterPerc]]: [[GenericLevel]]
+     * [[antiMatterPerc|GenericLevel]]: [[GenericLevel]]
    * RemoveBuffOfType
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * buffTypeToRemove: [[Entity]]
@@ -393,37 +393,37 @@
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
    * RestoreAntiMatter
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|antiMatter]]: [[GenericLevel]]
+     * [[antiMatter|GenericLevel]]: [[GenericLevel]]
    * RestoreHullPoints
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|hull]]: [[GenericLevel]]
+     * [[hull|GenericLevel]]: [[GenericLevel]]
    * RestoreHullPointsPerc
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|hullPerc]]: [[GenericLevel]]
+     * [[hullPerc|GenericLevel]]: [[GenericLevel]]
    * RestoreShieldPoints
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|shields]]: [[GenericLevel]]
+     * [[shields|GenericLevel]]: [[GenericLevel]]
    * RestoreShieldPointsPerc
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|shieldPerc]]: [[GenericLevel]]
+     * [[shieldPerc|GenericLevel]]: [[GenericLevel]]
    * ResurrectCapitalShip
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
    * RetaliateBounty
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|bountyAmount]]: [[GenericLevel]]
+     * [[bountyAmount|GenericLevel]]: [[GenericLevel]]
    * RetaliateDamage
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|damageRetaliationPerc]]: [[GenericLevel]]
+     * [[damageRetaliationPerc|GenericLevel]]: [[GenericLevel]]
    * RuinPlanet
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
      * afterRuinBuffType: [[Entity]]
    * SetTauntTargetToLastSpawner
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
    * SpawnResourceExtractors
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|numExtractors]]: [[GenericLevel]]
+     * [[numExtractors|GenericLevel]]: [[GenericLevel]]
    * SpawnShipsAtPlanet
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * spawnShipsLevelCount: [[Iteration]]
@@ -432,11 +432,11 @@
      * [[spawnShipsHyperspaceSpawnType|spawnShipsHyperspaceSpawnType]]: [[Enumeration]]
    * StealAntiMatterForFirstSpawner
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
-     * [[GenericLevel|antiMatter]]: [[GenericLevel]]
+     * [[antiMatter|GenericLevel]]: [[GenericLevel]]
    * StealResources
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
      * [[resourceToSteal|resourceToSteal]]: [[Enumeration]]
-     * [[GenericLevel|resourceAmount]]: [[GenericLevel]]
+     * [[resourceAmount|GenericLevel]]: [[GenericLevel]]
    * TeleportTowardsArbitraryTarget
      * [[instantActionTriggerType|instantActionTriggerType]]: [[Condition]]
    * TeleportTowardsMoveTarget

@@ -3,7 +3,7 @@
  * [[Buff|Buff]]
 
  * [[effectInfo| effectInfo]]
-   * [[AttachInfo|effectAttachInfo]]: [[AttachInfo]]
+   * [[effectAttachInfo|AttachInfo]]: [[AttachInfo]]
    * smallEffectName: [[Particle]]
    * mediumEffectName: [[Particle]]
    * largeEffectName: [[Particle]]

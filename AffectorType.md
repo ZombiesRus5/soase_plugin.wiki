@@ -1,21 +1,21 @@
 [[AffectorType|AffectorType]]: [[Condition]]
    * ColorOscillator
-     * [[AffectorContentsColorOscillator|AffectorContents]]: [[AffectorContentsColorOscillator]]
+     * [[AffectorContents|AffectorContentsColorOscillator]]: [[AffectorContentsColorOscillator]]
    * Drag
-     * [[AffectorContentsDrag|AffectorContents]]: [[AffectorContentsDrag]]
+     * [[AffectorContents|AffectorContentsDrag]]: [[AffectorContentsDrag]]
    * Fade
-     * [[AffectorContentsFade|AffectorContents]]: [[AffectorContentsFade]]
+     * [[AffectorContents|AffectorContentsFade]]: [[AffectorContentsFade]]
    * Jitter
-     * [[AffectorContentsJitter|AffectorContents]]: [[AffectorContentsJitter]]
+     * [[AffectorContents|AffectorContentsJitter]]: [[AffectorContentsJitter]]
    * KillParticlesNearPoint
-     * [[AffectorContentsKillParticlesNearPoint|AffectorContents]]: [[AffectorContentsKillParticlesNearPoint]]
+     * [[AffectorContents|AffectorContentsKillParticlesNearPoint]]: [[AffectorContentsKillParticlesNearPoint]]
    * LinearForceInDirection
-     * [[AffectorContentsLinearForceInDirection|AffectorContents]]: [[AffectorContentsLinearForceInDirection]]
+     * [[AffectorContents|AffectorContentsLinearForceInDirection]]: [[AffectorContentsLinearForceInDirection]]
    * LinearForceToPoint
-     * [[AffectorContentsLinearForceToPoint|AffectorContents]]: [[AffectorContentsLinearForceToPoint]]
+     * [[AffectorContents|AffectorContentsLinearForceToPoint]]: [[AffectorContentsLinearForceToPoint]]
    * LinearInflate
-     * [[AffectorContentsLinearInflate|AffectorContents]]: [[AffectorContentsLinearInflate]]
+     * [[AffectorContents|AffectorContentsLinearInflate]]: [[AffectorContentsLinearInflate]]
    * RotateAboutAxis
-     * [[AffectorContentsRotateAboutAxis|AffectorContents]]: [[AffectorContentsRotateAboutAxis]]
+     * [[AffectorContents|AffectorContentsRotateAboutAxis]]: [[AffectorContentsRotateAboutAxis]]
    * SizeOscillator
-     * [[AffectorContentsSizeOscillator|AffectorContents]]: [[AffectorContentsSizeOscillator]]
+     * [[AffectorContents|AffectorContentsSizeOscillator]]: [[AffectorContentsSizeOscillator]]

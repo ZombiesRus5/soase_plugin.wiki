@@ -3,5 +3,5 @@
      * baseDamage: [[Decimal]]
      * basePopulationKilled: [[Decimal]]
    * TRUE
-     * [[GenericLevel|baseDamage]]: [[GenericLevel]]
-     * [[GenericLevel|basePopulationKilled]]: [[GenericLevel]]
+     * [[baseDamage|GenericLevel]]: [[GenericLevel]]
+     * [[basePopulationKilled|GenericLevel]]: [[GenericLevel]]

@@ -8,5 +8,5 @@
    * subTemplates: [[Iteration]]
      * template: [[GalaxyTemplate]]
    * groups: [[Iteration]]
-     * [[GroupType|group]]: [[GroupType]]
+     * [[group|GroupType]]: [[GroupType]]
 

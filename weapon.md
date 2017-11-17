@@ -31,5 +31,5 @@
    * [[TravelSpeed|TravelSpeed]]: [[Decimal]]
    * [[Duration|Duration]]: [[Decimal]]
    * [[fireConstraintType|fireConstraintType]]: [[Condition]]
-   * [[weaponEffectsDef|WeaponEffects]]: [[weaponEffectsDef]]
+   * [[WeaponEffects|weaponEffectsDef]]: [[weaponEffectsDef]]
 

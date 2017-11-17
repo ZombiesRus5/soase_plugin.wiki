@@ -1,13 +1,13 @@
 [[aiUseTargetCondition|aiUseTargetCondition]]: [[Condition]]
    * AntimatterExceedsAmount
-     * [[GenericLevel|onlyAutoCastWhenTargetAntimatterExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTargetAntimatterExceedsAmount|GenericLevel]]: [[GenericLevel]]
    * Any
    * HasAbilityInCooldown
    * HasBuff
      * buffType: [[Entity]]
    * HasNoWeapons
    * HullDamageExceedsAmount
-     * [[GenericLevel|onlyAutoCastWhenTargetHullDamageExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTargetHullDamageExceedsAmount|GenericLevel]]: [[GenericLevel]]
    * Invalid
    * IsBoarded
    * IsCapitalShipOrStarbase
@@ -15,4 +15,4 @@
    * IsDifferentRoleType
    * IsNotWeaponDisabled
    * ShieldDamageExceedsAmount
-     * [[GenericLevel|onlyAutoCastWhenTargetShieldDamageExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTargetShieldDamageExceedsAmount|GenericLevel]]: [[GenericLevel]]

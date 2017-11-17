@@ -1,6 +1,6 @@
  * [[Sounddata| Sounddata]]
    * numEffects: [[Iteration]]
-     * [[SoundEffect|effect]]: [[SoundEffect]]
+     * [[effect|SoundEffect]]: [[SoundEffect]]
    * numMusic: [[Iteration]]
-     * [[Music|music]]: [[Music]]
+     * [[music|Music]]: [[Music]]
 

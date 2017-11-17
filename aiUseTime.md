@@ -14,18 +14,18 @@
    * OnlyWhenDisabled
    * OnlyWhenEnemyFleetWillPrevail
    * OnlyWhenHullDamageExceeds
-     * [[GenericLevel|onlyAutoCastWhenTotalHullDamageExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTotalHullDamageExceedsAmount|GenericLevel]]: [[GenericLevel]]
    * OnlyWhenManyTargetsHaveHullDamage
-     * [[GenericLevel|onlyAutoCastWhenTotalHullDamageExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTotalHullDamageExceedsAmount|GenericLevel]]: [[GenericLevel]]
    * OnlyWhenManyTargetsHaveShieldDamage
    * OnlyWhenManyTargetsHyperspacingTowardsMyGravityWell
    * OnlyWhenManyTargetsInCombatDoNotHaveBuff
-     * [[GenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTargetCountExceedsAmount|GenericLevel]]: [[GenericLevel]]
      * buffType: [[Entity]]
    * OnlyWhenManyTargetsInRange
-     * [[GenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTargetCountExceedsAmount|GenericLevel]]: [[GenericLevel]]
    * OnlyWhenManyTargetsInRangeOfBank
-     * [[GenericLevel|onlyAutoCastWhenTargetCountExceedsAmount]]: [[GenericLevel]]
+     * [[onlyAutoCastWhenTargetCountExceedsAmount|GenericLevel]]: [[GenericLevel]]
      * [[onlyAutoCastWhenTargetsInBank|onlyAutoCastWhenTargetsInBank]]: [[Enumeration]]
        * FRONT
        * BACK

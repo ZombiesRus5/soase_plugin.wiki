@@ -20,7 +20,7 @@
    * targetStartFollowRange: [[Decimal]]
    * targetMaxFollowRange: [[Decimal]]
    * nameStringID: [[StringInfo]]
-   * [[Cost|scuttleValue]]: [[Cost]]
+   * [[scuttleValue|Cost]]: [[Cost]]
    * baseScuttleTime: [[Decimal]]
    * ExplosionName: [[Explosion]]
    * minShadow: [[Decimal]]

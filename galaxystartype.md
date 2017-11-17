@@ -10,7 +10,7 @@
    * [[moveAreaRadius|moveAreaRadius]]: [[Decimal]]
    * [[hyperspaceExitRadius|hyperspaceExitRadius]]: [[Decimal]]
    * planetCount: [[Iteration]]
-     * [[GalaxyPlanetType|planet]]: [[GalaxyPlanetType]]
+     * [[planet|GalaxyPlanetType]]: [[GalaxyPlanetType]]
    * connectionCount: [[Iteration]]
      * [[connection| connection]]
        * planetIndexA: [[Integer]]

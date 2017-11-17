@@ -37,5 +37,5 @@
    * pixelsPerGalaxyUnit: [[Decimal]]
    * [[useRandomGenerator|useRandomGenerator]]: [[Condition]]
    * templates: [[Iteration]]
-     * [[TemplateType|template]]: [[TemplateType]]
+     * [[template|TemplateType]]: [[TemplateType]]
 

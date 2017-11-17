@@ -14,7 +14,7 @@
      * conditionBuffShortName: [[StringInfo]]
    * IfOwnerHasDestabilizationProtection
    * IfOwnerHasHullLessThanPerc
-     * [[GenericLevel|hullPerc]]: [[GenericLevel]]
+     * [[hullPerc|GenericLevel]]: [[GenericLevel]]
    * IfOwnerIsAboutToDie
    * IfOwnerIsFirstPlayerOwnedStarbaseAtOrbitbody
    * IfOwnerIsNotFirstPlayerOwnedStarbaseAtOrbitbody

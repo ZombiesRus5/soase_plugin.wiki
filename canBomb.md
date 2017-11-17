@@ -7,4 +7,4 @@
      * bombTransitTime: [[Decimal]]
      * bombEffectCount: [[Integer]]
      * bombEffectAngleVariance: [[Decimal]]
-     * [[weaponEffectsDef|bombEffectsDef]]: [[weaponEffectsDef]]
+     * [[bombEffectsDef|weaponEffectsDef]]: [[weaponEffectsDef]]

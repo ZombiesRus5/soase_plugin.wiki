@@ -1,4 +1,4 @@
 [[actionCountType|actionCountType]]: [[Condition]]
    * Finite
-     * [[GenericLevel|actionCount]]: [[GenericLevel]]
+     * [[actionCount|GenericLevel]]: [[GenericLevel]]
    * Infinite

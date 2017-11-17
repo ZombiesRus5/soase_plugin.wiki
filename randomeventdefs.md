@@ -6,5 +6,5 @@
    * lowAllegianceCheckPeriod: [[Decimal]]
    * lowAllegianceThreshold: [[Decimal]]
    * randomEventDefCount: [[Iteration]]
-     * [[RandomEventDefType|randomEventDef]]: [[RandomEventDefType]]
+     * [[randomEventDef|RandomEventDefType]]: [[RandomEventDefType]]
 

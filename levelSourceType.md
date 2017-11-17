@@ -1,7 +1,7 @@
 [[levelSourceType|levelSourceType]]: [[Condition]]
    * FixedLevel0
    * Intrinsic
-     * [[GenericLevel|minExperienceLevelRequired]]: [[GenericLevel]]
+     * [[minExperienceLevelRequired|GenericLevel]]: [[GenericLevel]]
    * ResearchStartsAt0
      * improveSourceResearchSubject: [[Entity]]
    * ResearchWithBase

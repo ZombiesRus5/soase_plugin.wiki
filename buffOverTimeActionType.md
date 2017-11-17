@@ -1,51 +1,51 @@
 [[buffOverTimeActionType|buffOverTimeActionType]]: [[Condition]]
    * DoDamage
-     * [[GenericLevel|damageRate]]: [[GenericLevel]]
+     * [[damageRate|GenericLevel]]: [[GenericLevel]]
      * [[damageAffectType|damageAffectType]]: [[Enumeration]]
      * [[damageType|damageType]]: [[Enumeration]]
      * isDamageShared: [[Boolean]]
    * DoDamageAndGiveResourceCostPerc
-     * [[GenericLevel|resourceGainPerc]]: [[GenericLevel]]
-     * [[GenericLevel|damageRate]]: [[GenericLevel]]
+     * [[resourceGainPerc|GenericLevel]]: [[GenericLevel]]
+     * [[damageRate|GenericLevel]]: [[GenericLevel]]
    * DoDamageToPlanet
-     * [[GenericLevel|damageRate]]: [[GenericLevel]]
-     * [[GenericLevel|populationKillRate]]: [[GenericLevel]]
+     * [[damageRate|GenericLevel]]: [[GenericLevel]]
+     * [[populationKillRate|GenericLevel]]: [[GenericLevel]]
    * DoDamageToTarget
-     * [[GenericLevel|damageRate]]: [[GenericLevel]]
+     * [[damageRate|GenericLevel]]: [[GenericLevel]]
      * [[damageAffectType|damageAffectType]]: [[Enumeration]]
      * [[damageType|damageType]]: [[Enumeration]]
      * isDamageShared: [[Boolean]]
    * DoModuleConstruction
-     * [[GenericLevel|buildRate]]: [[GenericLevel]]
-     * [[GenericLevel|moduleCostFraction]]: [[GenericLevel]]
+     * [[buildRate|GenericLevel]]: [[GenericLevel]]
+     * [[moduleCostFraction|GenericLevel]]: [[GenericLevel]]
    * DoPercOfMaxDamageToPlanet
-     * [[GenericLevel|damageRate]]: [[GenericLevel]]
-     * [[GenericLevel|populationKillRate]]: [[GenericLevel]]
+     * [[damageRate|GenericLevel]]: [[GenericLevel]]
+     * [[populationKillRate|GenericLevel]]: [[GenericLevel]]
    * DrainAntiMatter
-     * [[GenericLevel|drainAntiMatterRate]]: [[GenericLevel]]
+     * [[drainAntiMatterRate|GenericLevel]]: [[GenericLevel]]
    * DrainAntiMatterAndDoDamage
-     * [[GenericLevel|drainAntiMatterRate]]: [[GenericLevel]]
-     * [[GenericLevel|damageRate]]: [[GenericLevel]]
+     * [[drainAntiMatterRate|GenericLevel]]: [[GenericLevel]]
+     * [[damageRate|GenericLevel]]: [[GenericLevel]]
      * isDamageShared: [[Boolean]]
    * EarnCredits
-     * [[GenericLevel|earnRate]]: [[GenericLevel]]
+     * [[earnRate|GenericLevel]]: [[GenericLevel]]
    * EarnResources
-     * [[GenericLevel|earnRate]]: [[GenericLevel]]
+     * [[earnRate|GenericLevel]]: [[GenericLevel]]
    * Magnetize
      * [[targetFilter| targetFilter]]
-     * [[GenericLevel|range]]: [[GenericLevel]]
-     * [[GenericLevel|maxNumTargets]]: [[GenericLevel]]
-     * [[GenericLevel|damagePerImpact]]: [[GenericLevel]]
+     * [[range|GenericLevel]]: [[GenericLevel]]
+     * [[maxNumTargets|GenericLevel]]: [[GenericLevel]]
+     * [[damagePerImpact|GenericLevel]]: [[GenericLevel]]
      * pullForceMagnitude: [[Decimal]]
    * RestoreAllegiance
-     * [[GenericLevel|allegianceRestoreRate]]: [[GenericLevel]]
+     * [[allegianceRestoreRate|GenericLevel]]: [[GenericLevel]]
    * RestoreAntiMatter
-     * [[GenericLevel|antiMatterRestoreRate]]: [[GenericLevel]]
+     * [[antiMatterRestoreRate|GenericLevel]]: [[GenericLevel]]
    * RestoreHull
-     * [[GenericLevel|hullRestoreRate]]: [[GenericLevel]]
+     * [[hullRestoreRate|GenericLevel]]: [[GenericLevel]]
    * RestorePlanetHealth
-     * [[GenericLevel|planetHealthRestoreRate]]: [[GenericLevel]]
+     * [[planetHealthRestoreRate|GenericLevel]]: [[GenericLevel]]
    * RestoreShields
-     * [[GenericLevel|shieldRestoreRate]]: [[GenericLevel]]
+     * [[shieldRestoreRate|GenericLevel]]: [[GenericLevel]]
    * StealPlanetProduction
-     * [[GenericLevel|stolenPlanetProductionPerc]]: [[GenericLevel]]
+     * [[stolenPlanetProductionPerc|GenericLevel]]: [[GenericLevel]]

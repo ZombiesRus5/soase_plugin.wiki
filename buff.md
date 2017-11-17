@@ -12,7 +12,7 @@
    * numPeriodicActions: [[Iteration]]
      * [[periodicAction| periodicAction]]
        * [[actionCountType|actionCountType]]: [[Condition]]
-       * [[GenericLevel|actionIntervalTime]]: [[GenericLevel]]
+       * [[actionIntervalTime|GenericLevel]]: [[GenericLevel]]
        * [[buffInstantActionType|buffInstantActionType]]: [[Condition]]
    * numOverTimeActions: [[Iteration]]
      * [[overTimeAction| overTimeAction]]
@@ -20,7 +20,7 @@
    * numEntityModifiers: [[Iteration]]
      * [[entityModifier| entityModifier]]
        * [[buffEntityModifierType|buffEntityModifierType]]: [[Enumeration]]
-       * [[GenericLevel|value]]: [[GenericLevel]]
+       * [[value|GenericLevel]]: [[GenericLevel]]
    * numEntityBoolModifiers: [[Iteration]]
      * [[entityBoolModifier|entityBoolModifier]]: [[Enumeration]]
        * ActivelyBeingConstructed

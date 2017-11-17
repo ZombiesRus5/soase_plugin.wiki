@@ -1,7 +1,7 @@
 [[EmitterType|EmitterType]]: [[Condition]]
    * Point
-     * [[EmitterContentsPoint|EmitterContents]]: [[EmitterContentsPoint]]
+     * [[EmitterContents|EmitterContentsPoint]]: [[EmitterContentsPoint]]
    * Ring
-     * [[EmitterContentsRing|EmitterContents]]: [[EmitterContentsRing]]
+     * [[EmitterContents|EmitterContentsRing]]: [[EmitterContentsRing]]
    * Sphere
-     * [[EmitterContentsSphere|EmitterContents]]: [[EmitterContentsSphere]]
+     * [[EmitterContents|EmitterContentsSphere]]: [[EmitterContentsSphere]]

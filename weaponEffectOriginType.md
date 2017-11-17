@@ -3,4 +3,4 @@
      * [[targetCentricEffectPointSpawnInfo| targetCentricEffectPointSpawnInfo]]
        * [[spawnType|spawnType]]: [[Condition]]
    * Targetter
-     * [[AttachInfo|weaponEffectAttachInfo]]: [[AttachInfo]]
+     * [[weaponEffectAttachInfo|AttachInfo]]: [[AttachInfo]]

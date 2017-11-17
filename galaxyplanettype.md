@@ -20,7 +20,7 @@
    * quickStartUpgradeLevelForTacticalModules: [[Integer]]
    * quickStartUpgradeLevelForArtifacts: [[Integer]]
    * quickStartUpgradeLevelForInfrastructure: [[Integer]]
-   * [[TemplateType|planetItems]]: [[TemplateType]]
+   * [[planetItems|TemplateType]]: [[TemplateType]]
    * spawnProbability: [[Decimal]]
    * useDefaultTemplate: [[Boolean]]
    * entityCount: [[Integer]]

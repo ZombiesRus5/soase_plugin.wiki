@@ -3,7 +3,7 @@
    * OnAbilityUsed
    * OnBuffFinish
    * OnChance
-     * [[GenericLevel|buffApplyChance]]: [[GenericLevel]]
+     * [[buffApplyChance|GenericLevel]]: [[GenericLevel]]
    * OnCondition
      * [[instantActionConditionType|instantActionConditionType]]: [[Condition]]
    * OnDamageTaken
@@ -15,4 +15,4 @@
    * OnWeaponFired
      * numWeaponClasses: [[Iteration]]
        * [[weaponClassForWeaponPassive|WeaponClassType]]: [[Enumeration]]
-     * [[GenericLevel|passiveWeaponEffectChance]]: [[GenericLevel]]
+     * [[passiveWeaponEffectChance|GenericLevel]]: [[GenericLevel]]

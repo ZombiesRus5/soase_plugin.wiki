@@ -1,6 +1,6 @@
 [[criteriaType|criteriaType]]: [[Condition]]
    * None
    * Research
-     * [[researchPrerequisites|prerequisites]]: [[researchPrerequisites]]
+     * [[prerequisites|researchPrerequisites]]: [[researchPrerequisites]]
    * StarBaseUpgradeLevel
      * [[levelRequirements| levelRequirements]]

@@ -16,5 +16,5 @@
          * maxPercentage: [[Decimal]]
        * militiaColonizationPerc: [[Integer]]
        * planetGroupCount: [[Iteration]]
-         * [[PlanetGroupType|planetGroup]]: [[PlanetGroupType]]
+         * [[planetGroup|PlanetGroupType]]: [[PlanetGroupType]]
 
