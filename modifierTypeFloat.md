@@ -1,4 +1,4 @@
-[[modifierTypeFloat|modifierType]]: [[Condition]]
+[[modifierType|modifierTypeFloat]]: [[Condition]]
    * AllegianceFromCultureMaxPerc
      * baseValue: [[Decimal]]
      * perLevelValue: [[Decimal]]
