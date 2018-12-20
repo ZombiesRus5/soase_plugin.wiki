@@ -25,8 +25,6 @@
          * teamIndex : [[Integer]]
          * startingCredits : [[Integer]]
          * startingMetal : [[Integer]]
-         * startingCrystal : [[Integer]]
-         * playerType : [[Any]]
          * themeGroup : [[Any]]
          * themeIndex : [[Integer]]
          * pictureGroup : [[Any]]

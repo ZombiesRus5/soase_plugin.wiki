@@ -15,8 +15,6 @@
      * pictureGroup : [[Any]]
    * validThemeGroups : [[Iteration]]
      * themeGroup : [[Any]]
-   * npcPlayers : [[Iteration]]
-     * [[player|PlayerType]] : [[PlayerType]]
    * autoAddMiltiaPlayerCountPerGalaxy : [[Decimal]]
    * autoAddMilitiaPlayers : [[Iteration]]
      * [[player|PlayerType]] : [[PlayerType]]

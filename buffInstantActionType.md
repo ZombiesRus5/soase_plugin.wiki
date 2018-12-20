@@ -460,9 +460,6 @@
        * [[spawnShips| spawnShips]]
      * spawnShipsArrivalDelayTime : [[Decimal]]
      * [[spawnShipsHyperspaceSpawnType|spawnShipsHyperspaceSpawnType]] : [[Enumeration]]
-     * shouldAdoptFirstSpawnersMinorFactionState : [[Boolean]]
-     * spawnShipsMinStartingHullPerc : [[Decimal]]
-     * spawnShipsMaxStartingHullPerc : [[Decimal]]
    * SpawnShipsAtPlanetWithRandomTarget
      * [[instantActionTriggerType|instantActionTriggerType]] : [[null]]
      * [[targetFilter| targetFilter]]

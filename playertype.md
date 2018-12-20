@@ -9,8 +9,6 @@
    * startingCredits : [[Integer]]
    * startingMetal : [[Integer]]
    * startingCrystal : [[Integer]]
-   * playerType : [[Any]]
-   * minorFactionPlayerDefName : [[Any]]
    * themeGroup : [[Any]]
    * themeIndex : [[Integer]]
    * pictureGroup : [[Any]]
