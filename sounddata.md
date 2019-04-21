@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[Sounddata| Sounddata]]
    * numEffects : [[Iteration]]
      * [[effect|SoundEffect]] : [[SoundEffect]]

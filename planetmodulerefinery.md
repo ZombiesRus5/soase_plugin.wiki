@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[PlanetModuleRefinery| PlanetModuleRefinery]]
    * minZoomDistanceMult : [[Decimal]]
    * ability:0 : [[Entity]]

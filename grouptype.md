@@ -4,18 +4,8 @@
 
  * [[GroupType| GroupType]]
    * [[condition| condition]]
-     * [[type|type]] : [[Enumeration]]
-       * 
-       * Always
-       * NoPlanetOwner
-       * NoPlanetOwnerWithChance
-       * PlanetOwnerIsMilitia
-       * PlanetOwnerIsMilitiaWithChance
-       * PlanetOwnerIsMinorFactionWithFactionName
-       * PlanetOwnerIsRaceNormalStart
-       * PlanetOwnerIsRaceQuickStart
-     * param : [[Any]]
-   * owner : [[Any]]
+     * [[type|type]] : [[null]]
+   * owner : [[GalaxyDesign]]
    * colonizeChance : [[Integer]]
    * items : [[Iteration]]
      * item : [[GalaxyDesign]]

@@ -337,6 +337,9 @@
      * [[instantActionTriggerType|instantActionTriggerType]] : [[null]]
    * DoInterruptUltimate
      * [[instantActionTriggerType|instantActionTriggerType]] : [[null]]
+   * DoScuttle
+     * [[instantActionTriggerType|instantActionTriggerType]] : [[null]]
+     * [[scuttleRefundPercentage|GenericLevel]] : [[GenericLevel]]
    * Explore
      * [[instantActionTriggerType|instantActionTriggerType]] : [[null]]
    * ForceAttackersToRepickAttackTarget
@@ -460,6 +463,9 @@
        * [[spawnShips| spawnShips]]
      * spawnShipsArrivalDelayTime : [[Decimal]]
      * [[spawnShipsHyperspaceSpawnType|spawnShipsHyperspaceSpawnType]] : [[Enumeration]]
+     * shouldAdoptFirstSpawnersMinorFactionState : [[Boolean]]
+     * spawnShipsMinStartingHullPerc : [[Decimal]]
+     * spawnShipsMaxStartingHullPerc : [[Decimal]]
    * SpawnShipsAtPlanetWithRandomTarget
      * [[instantActionTriggerType|instantActionTriggerType]] : [[null]]
      * [[targetFilter| targetFilter]]

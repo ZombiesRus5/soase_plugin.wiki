@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[ResearchSubject| ResearchSubject]]
    * hudIcon : [[Brush]]
    * smallHudIcon : [[Brush]]

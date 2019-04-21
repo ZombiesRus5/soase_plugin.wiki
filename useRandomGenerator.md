@@ -18,17 +18,7 @@
            * Wormhole
            * PhaseLane
      * playerCount : [[Iteration]]
-       * [[player| player]]
-         * designName : [[Any]]
-         * inGameName : [[Any]]
-         * overrideRaceName : [[Any]]
-         * teamIndex : [[Integer]]
-         * startingCredits : [[Integer]]
-         * startingMetal : [[Integer]]
-         * themeGroup : [[Any]]
-         * themeIndex : [[Integer]]
-         * pictureGroup : [[Any]]
-         * pictureIndex : [[Integer]]
+       * [[player|PlayerStructure]] : [[PlayerStructure]]
    * TRUE
      * [[randomizerParams| randomizerParams]]
        * [[starPosOffsetRange| starPosOffsetRange]]

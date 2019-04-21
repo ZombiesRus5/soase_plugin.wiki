@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[Buff| Buff]]
    * [[onReapplyDuplicateType|onReapplyDuplicateType]] : [[Enumeration]]
    * [[buffStackingLimitType|buffStackingLimitType]] : [[Enumeration]]
@@ -22,46 +25,7 @@
        * [[buffEntityModifierType|buffEntityModifierType]] : [[Enumeration]]
        * [[value|GenericLevel]] : [[GenericLevel]]
    * numEntityBoolModifiers : [[Iteration]]
-     * [[entityBoolModifier|entityBoolModifier]] : [[Enumeration]]
-       * ActivelyBeingConstructed
-       * Boarded
-       * CanBeCaptured
-       * CancelCannotBeDamaged
-       * CancelPhaseOut
-       * CannotBeColonized
-       * CannotBeDamaged
-       * CannotBeScuttled
-       * DetectIncomingHyperspacingEntities
-       * DisableAbilities
-       * DisableAbilitiesUltimate
-       * DisableAngularEngines
-       * DisableConstruction
-       * DisableFighterLaunch
-       * DisableLinearEngines
-       * DisableModuleFunctionality
-       * DisablePhaseJump
-       * DisableRegeneration
-       * DisableWeapons
-       * DisableWeaponsUltimate
-       * ForceIsDamagedOverlayInHyperspace
-       * HasDestabilizedHyperspaceEffect
-       * HasShieldMeshEffect
-       * HasTauntTarget
-       * ImmuneToNonUltimateDisable
-       * InstantBuildFighters
-       * IsFlagship
-       * IsIllusionShip
-       * IsInNonFriendlyGravityWell
-       * IsInvisible
-       * IsPhaseGateEndPoint
-       * IsResourceFocusActive
-       * JumpBlockerImmune
-       * NextAbilityAmplified
-       * PhaseDodge
-       * PhaseOut
-       * PlanetBombingDamageAsDamageDealer
-       * ProxySensor
-       * WeaponsDealNoDamage
+     * [[entityBoolModifier|entityBoolModifierType]] : [[Enumeration]]
    * numFinishConditions : [[Iteration]]
      * [[finishCondition| finishCondition]]
        * [[finishConditionType|finishConditionType]] : [[null]]

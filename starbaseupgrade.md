@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[StarBaseUpgrade| StarBaseUpgrade]]
    * stageCount : [[Iteration]]
      * [[stage| stage]]

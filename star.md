@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[Star| Star]]
    * coronaStartColor : [[Color]]
    * coronaEndColor : [[Color]]

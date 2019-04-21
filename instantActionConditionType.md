@@ -18,3 +18,4 @@
    * IfOwnerIsAboutToDie
    * IfOwnerIsFirstPlayerOwnedStarbaseAtOrbitbody
    * IfOwnerIsNotFirstPlayerOwnedStarbaseAtOrbitbody
+   * IfTargetIsNotMinorFactionOwned

@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[Fighter| Fighter]]
    * [[defaultAutoAttackRange|defaultAutoAttackRange]] : [[Enumeration]]
    * defaultAutoAttackOn : [[Boolean]]

@@ -7,6 +7,7 @@
      * ShieldPointRestoreRate : [[Decimal]]
      * BaseArmorPoints : [[Decimal]]
      * maxMitigation : [[Decimal]]
+     * relationshipChangeRate : [[Decimal]]
    * TRUE
      * [[ExperiencePointsForDestroying|GenericLevel]] : [[GenericLevel]]
      * [[MaxHullPoints|GenericLevel]] : [[GenericLevel]]
@@ -15,3 +16,4 @@
      * [[ShieldPointRestoreRate|GenericLevel]] : [[GenericLevel]]
      * [[BaseArmorPoints|GenericLevel]] : [[GenericLevel]]
      * [[maxMitigation|GenericLevel]] : [[GenericLevel]]
+     * [[relationshipChangeRate|GenericLevel]] : [[GenericLevel]]

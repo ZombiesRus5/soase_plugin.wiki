@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[StarBase| StarBase]]
    * ability:0 : [[Entity]]
    * ability:1 : [[Entity]]
@@ -80,6 +83,7 @@
    * maxSpeedLinear : [[Decimal]]
    * maxRollRate : [[Decimal]]
    * maxRollAngle : [[Decimal]]
+   * [[useCustomHyperspaceEffects|useCustomHyperspaceEffects]] : [[null]]
    * mass : [[Decimal]]
    * HyperspaceChargingSoundID : [[Sound]]
    * HyperspaceTravelSoundID : [[Sound]]

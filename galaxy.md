@@ -1,5 +1,7 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[Galaxy| Galaxy]]
-   * versionNumber : [[Integer]]
    * isBrowsable : [[Boolean]]
    * browsePictureName : [[Any]]
    * browseName : [[Any]]

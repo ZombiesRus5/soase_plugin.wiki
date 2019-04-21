@@ -11,6 +11,9 @@ An Ability is an entity file that can be assigned to an object as the
 "front end" for a buff.	
 		
 ]]
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[Ability| Ability]]
    * [[buffInstantActionType|buffInstantActionType]] : [[null]]
    * toggleStateOnNameStringID : [[StringInfo]]

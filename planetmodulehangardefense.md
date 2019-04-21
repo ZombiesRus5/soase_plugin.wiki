@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[PlanetModuleHangarDefense| PlanetModuleHangarDefense]]
    * minZoomDistanceMult : [[Decimal]]
    * ability:0 : [[Entity]]

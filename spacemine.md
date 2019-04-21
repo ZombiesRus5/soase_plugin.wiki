@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[SpaceMine| SpaceMine]]
    * ability:0 : [[Entity]]
    * ability:1 : [[Entity]]

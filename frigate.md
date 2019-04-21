@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[Frigate| Frigate]]
    * [[defaultAutoAttackRange|defaultAutoAttackRange]] : [[Enumeration]]
    * defaultAutoAttackOn : [[Boolean]]
@@ -48,6 +51,7 @@
    * maxSpeedLinear : [[Decimal]]
    * maxRollRate : [[Decimal]]
    * maxRollAngle : [[Decimal]]
+   * [[useCustomHyperspaceEffects|useCustomHyperspaceEffects]] : [[null]]
    * squadTypeEntityDef:0 : [[Entity]]
    * squadAntiMatterCost:0 : [[Decimal]]
    * squadTypeEntityDef:1 : [[Entity]]

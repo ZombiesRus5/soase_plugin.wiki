@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[GalaxyScenarioDef| GalaxyScenarioDef]]
    * starTypeCount : [[Iteration]]
      * [[starType|OrbitBodyDesign]] : [[OrbitBodyDesign]]
@@ -15,7 +18,7 @@
      * pictureGroup : [[Any]]
    * validThemeGroups : [[Iteration]]
      * themeGroup : [[Any]]
-   * autoAddMiltiaPlayerCountPerGalaxy : [[Decimal]]
-   * autoAddMilitiaPlayers : [[Iteration]]
-     * [[player|PlayerType]] : [[PlayerType]]
+   * npcPlayers : [[Iteration]]
+     * [[player|PlayerStructure]] : [[PlayerStructure]]
+   * npcMiltiaPlayerCountPerGalaxy : [[Decimal]]
 

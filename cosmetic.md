@@ -58,6 +58,7 @@
    * maxSpeedLinear : [[Decimal]]
    * maxRollRate : [[Decimal]]
    * maxRollAngle : [[Decimal]]
+   * [[useCustomHyperspaceEffects|useCustomHyperspaceEffects]] : [[null]]
    * NumSoundsFor:ONATTACKORDERISSUED : [[Iteration]]
      * SoundID : [[Sound]]
    * NumSoundsFor:ONCREATION : [[Iteration]]

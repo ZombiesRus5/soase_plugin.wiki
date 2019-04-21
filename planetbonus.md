@@ -1,3 +1,6 @@
+==References==
+ * [[Rebellion|Rebellion]]
+
  * [[PlanetBonus| PlanetBonus]]
    * minUpgradeLevelNeeded : [[Integer]]
    * maxUpgradeLevelNeeded : [[Integer]]
